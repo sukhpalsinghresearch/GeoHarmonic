@@ -1,12 +1,15 @@
 cff-version: 1.2.0
 message: "If you use this software or reproducible benchmark suite, please cite the accompanying IEEE JBHI manuscript."
 title: "GeoHarmonic: Physics-Constrained Riemannian-Harmonic Gait Analysis and Conformal Selective Screening for Parkinson's Disease"
-version: "8.0.0"
+version: "9.0.0"
 date-released: "2026-12-29"
 license: MIT
+repository-code: "https://github.com/sukhpalsinghresearch/GeoHarmonic"
+url: "https://github.com/sukhpalsinghresearch/GeoHarmonic"
 authors:
   - family-names: Singh
     given-names: Sukhpal
+    email: ssingh1_phd23@thapar.edu
     affiliation: "Department of Computer Science and Engineering, Thapar Institute of Engineering and Technology, Patiala, India"
   - family-names: Pannu
     given-names: Husanbir Singh
