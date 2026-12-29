@@ -1,21 +1,24 @@
 cff-version: 1.2.0
-message: "If you use this software or reproducible benchmark suite, please cite the accompanying IEEE JBHI manuscript."
+message: "If you use GeoHarmonic & CGSW, please cite the software and accompanying manuscript."
 title: "GeoHarmonic: Physics-Constrained Riemannian-Harmonic Gait Analysis and Conformal Selective Screening for Parkinson's Disease"
-version: "9.0.0"
+version: "1.0.0"
 date-released: "2026-12-29"
-license: MIT
-repository-code: "https://github.com/sukhpalsinghresearch/GeoHarmonic"
-url: "https://github.com/sukhpalsinghresearch/GeoHarmonic"
+type: software
 authors:
   - family-names: Singh
     given-names: Sukhpal
     email: ssingh1_phd23@thapar.edu
+    orcid: "https://orcid.org/0009-0005-5458-1300"
     affiliation: "Department of Computer Science and Engineering, Thapar Institute of Engineering and Technology, Patiala, India"
   - family-names: Pannu
     given-names: Husanbir Singh
+    email: hspannu@thapar.edu
+    orcid: "https://orcid.org/0000-0002-8375-5235"
     affiliation: "Department of Computer Science and Engineering, Thapar Institute of Engineering and Technology, Patiala, India"
   - family-names: Saini
     given-names: Poonam
+    email: poonamsaini@pec.edu.in
+    orcid: "https://orcid.org/0000-0002-5271-7025"
     affiliation: "Department of Computer Science and Engineering, Punjab Engineering College, Chandigarh, India"
 keywords:
   - Parkinson's disease
@@ -26,3 +29,6 @@ keywords:
   - conformal prediction
   - out-of-distribution detection
   - differential diagnosis
+repository-code: "https://github.com/sukhpalsinghresearch/GeoHarmonic"
+url: "https://github.com/sukhpalsinghresearch/GeoHarmonic"
+license: MIT

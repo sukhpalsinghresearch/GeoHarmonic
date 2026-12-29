@@ -1,0 +1,94 @@
+<mxfile host="app.diagrams.net" modified="2026-12-25T12:00:00.000Z" agent="Antigravity-v6.2" version="24.7.17">
+  <diagram id="paper1-v62-arch" name="Figure 1 - GeoHarmonic-v6 &amp; CGSW Pipeline">
+    <mxGraphModel dx="1440" dy="860" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1260" pageHeight="720" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <!-- Column 1: Multi-Cohort Ingestion & Layer-1 Canonical Physics -->
+        <mxCell id="c1_hdr" value="&lt;b&gt;1. Multi-Cohort Inputs &amp; Canonical SO(3)&lt;/b&gt;&lt;br&gt;6 Cohorts · N = 1,086 Pub / 1,078 QC · Zero Overlap" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#004D40;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=10.5;align=center;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="270" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="c1_ta" value="&lt;b&gt;Track A: Lower-Back IMU (100 Hz)&lt;/b&gt;&lt;br&gt;• Clinical Gait (Paris, N=260, 8 cohorts, XSens/Techno.)&lt;br&gt;• Frozen Ext: Mobilise-D (EU, Lab N=105, FL &gt;10s 96 / &lt;10s 97)&lt;br&gt;• Frozen Ext: FoG-STAR OFF-Med (22 enr / 16 QC, 60→100 Hz)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F9FF;strokeColor=#0072B2;strokeWidth=1.2;fontFamily=Times New Roman;fontSize=9.8;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="20" y="84" width="270" height="104" as="geometry"/>
+        </mxCell>
+        <mxCell id="c1_tb" value="&lt;b&gt;Track B: Bilateral VGRF Insoles (100 Hz)&lt;/b&gt;&lt;br&gt;• Source: PhysioNet gaitpdb (166 pub / 165 QC: 93 PD, 72 HC)&lt;br&gt;• Frozen Ext: gaitndd (64 pub / 63 QC: 15 PD, 19 HD, 13 ALS, 16 HC)&lt;br&gt;• Cycle-locked 12-col + DFA-α + PCI + SampEn + 6×6 AIM-SPD" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF8F0;strokeColor=#D55E00;strokeWidth=1.2;fontFamily=Times New Roman;fontSize=9.8;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="20" y="202" width="270" height="92" as="geometry"/>
+        </mxCell>
+        <mxCell id="c1_tc" value="&lt;b&gt;Track C: Dual-Wrist Smartwatches (100 Hz)&lt;/b&gt;&lt;br&gt;• PhysioNet PADS (N=469: 276 PD, 114 DD, 79 HC)&lt;br&gt;• 11 Seated Tasks · 0.5 s trim + l1-trend + 20 Hz LPF pre-jerk&lt;br&gt;• Move-Only, Age-Matched (-33 HC, N=436), +Demo, +PDNMS" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDF2FA;strokeColor=#CC79A7;strokeWidth=1.2;fontFamily=Times New Roman;fontSize=9.8;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="20" y="308" width="270" height="92" as="geometry"/>
+        </mxCell>
+        <mxCell id="c1_qc" value="&lt;b&gt;Layer 1: Canonical SO(3) Physics &amp; QC Gate&lt;/b&gt;&lt;br&gt;• Bout-local SO(3) (V, AP, ML): Rayleigh even/odd + braking sign&lt;br&gt;• Yaw gate |ω_V| &lt; 0.52 rad/s · Co-rotate Acc, 20Hz-LPF Jerk &amp; Gyro&lt;br&gt;• 145-D harmonic/kinematic descriptor · van Hees (2.5h FL ≥80 s)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3F4F6;strokeColor=#4B5563;strokeWidth=1.3;fontFamily=Times New Roman;fontSize=9.5;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="20" y="418" width="270" height="92" as="geometry"/>
+        </mxCell>
+
+        <!-- Column 2: GeoHarmonic-v6 Five-Stream Engine -->
+        <mxCell id="c2_hdr" value="&lt;b&gt;2. GeoHarmonic-v6 Five-Stream Physics &amp; SPD Engine&lt;/b&gt;&lt;br&gt;Strict Deterministic Precision (TF32=False · fp32 Neural / fp64 LAPACK)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#004D40;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=10.5;align=center;" vertex="1" parent="1">
+          <mxGeometry x="330" y="20" width="320" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="c2_hnet" value="&lt;b&gt;Stream 1: SO3-SW-HNet (Strict fp32)&lt;/b&gt;&lt;br&gt;• 3-Scale Inception-1D + Attn Pool on 9-ch [a, j, ω] + 145-D Harm MLP&lt;br&gt;• Disentangled Bottleneck: z = [z_path (12D) ‖ z_conf (4D)]&lt;br&gt;• U-HSIC (non-HS stratum) + (1/48)‖Corr(z_p, z_c)‖²_F + 82/18 Inner ES" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#E69F00;strokeWidth=1.4;fontFamily=Times New Roman;fontSize=9.6;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="330" y="84" width="320" height="104" as="geometry"/>
+        </mxCell>
+        <mxCell id="c2_spd" value="&lt;b&gt;Streams 2–3: SO(2)-Bures-OT &amp; MB-AIMNet (fp64)&lt;/b&gt;&lt;br&gt;• Block-norm OAS 9×9 SPD + 6-ch Sub-Band &amp; Lag AIM-Tangent Bank&lt;br&gt;• Bounded SO(2)-Procrustes |θ| ≤ 25° (no 180° flips) BEFORE Monge OT&lt;br&gt;• 3 Protocols: Zero-Shot / U-RPA (γ=0.5) / HRA (10 Unlabeled HC Anchors)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#2166AC;strokeWidth=1.4;fontFamily=Times New Roman;fontSize=9.6;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="330" y="202" width="320" height="104" as="geometry"/>
+        </mxCell>
+        <mxCell id="c2_aux" value="&lt;b&gt;Streams 4–5 &amp; Track C Extension&lt;/b&gt;&lt;br&gt;• Full-Harmonic LightGBM (145-D Bellanca 20-harm + kinematic)&lt;br&gt;• PatchTST-1D (RevIN instance-normalized 9-ch patched transformer)&lt;br&gt;• Track C: BiTask-SFA-SPD (11-task bilateral L/R spectral + AIM/BW)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDF2FA;strokeColor=#CC79A7;strokeWidth=1.2;fontFamily=Times New Roman;fontSize=9.6;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="330" y="320" width="320" height="92" as="geometry"/>
+        </mxCell>
+        <mxCell id="c2_fuse" value="&lt;b&gt;Unweighted L2-Calibrated Logit Meta-Stacker (C = 0.15)&lt;/b&gt;&lt;br&gt;p_v6 = σ(Σ w_m · logit(p_m) + b) · Strictly Out-of-Fold Outer Fit (ECE = 0.028)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E6F4F1;strokeColor=#004D40;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=9.6;align=center;" vertex="1" parent="1">
+          <mxGeometry x="330" y="428" width="320" height="82" as="geometry"/>
+        </mxCell>
+
+        <!-- Frozen Boundary Wall -->
+        <mxCell id="wall" value="" style="endArrow=none;dashed=1;strokeWidth=2;strokeColor=#DC2626;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="678" y="74" as="sourcePoint"/>
+            <mxPoint x="678" y="520" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wall_lbl" value="&lt;b&gt;100% FROZEN SOURCE WEIGHTS&lt;/b&gt;&lt;br&gt;(Zero Target Patient Labels)" style="text;html=1;align=center;verticalAlign=middle;fontColor=#B91C1C;fontFamily=Times New Roman;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="605" y="522" width="146" height="30" as="geometry"/>
+        </mxCell>
+
+        <!-- Column 3: Layer-2 CGSW & Layer-3 Mechanistic XAI -->
+        <mxCell id="c3_hdr" value="&lt;b&gt;3. Conformal Gait Safety Wrapper (CGSW)&lt;/b&gt;&lt;br&gt;Open-Set OOD + Fold-Disjoint Conformal + XAI" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF2F2;strokeColor=#991B1B;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=10.5;align=center;" vertex="1" parent="1">
+          <mxGeometry x="704" y="20" width="265" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="c3_l2a" value="&lt;b&gt;Layer 2a: Class-Conditional OOD Gate&lt;/b&gt;&lt;br&gt;• 5-Fold OOF PCA-Whitened Min-Mahalanobis²&lt;br&gt;• Track A: PCA-≤8 on 18-D Physics (α_out = 10%)&lt;br&gt;• Track B: PCA-≤10 on AIM+Tabular (α_out = 5%)&lt;br&gt;• Flags Unseen MS / COPD / PFF / HD / ALS" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF7ED;strokeColor=#C2410C;strokeWidth=1.2;fontFamily=Times New Roman;fontSize=9.6;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="704" y="84" width="265" height="106" as="geometry"/>
+        </mxCell>
+        <mxCell id="c3_l2b" value="&lt;b&gt;Layer 2b: Conformal Safety Triage&lt;/b&gt;&lt;br&gt;• Fold-disjoint OOF cross-conformal (Tracks A/C)&lt;br&gt;• True 2D CV+ + KMM (B≤2.5) + MLLS (Ext.)&lt;br&gt;• Singleton {PD}/{Non-PD} → Automated Screen&lt;br&gt;• Ambiguous {0,1} or OOD → Specialist Referral" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F0FDF4;strokeColor=#15803D;strokeWidth=1.2;fontFamily=Times New Roman;fontSize=9.6;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="704" y="206" width="265" height="112" as="geometry"/>
+        </mxCell>
+        <mxCell id="c3_l3" value="&lt;b&gt;Layer 3: Mechanistic Clinical Report Card&lt;/b&gt;&lt;br&gt;• Bellanca 20-Harmonic HR_V / HR_AP / HR_ML&lt;br&gt;• True Bilateral Stance SI% &amp; IMU Step SI%&lt;br&gt;• 9×9 ΔR_PD-RIL Covariance &amp; PADS Wrist PSD&lt;br&gt;• 10-Bin Chaibub Neto Audit (1,000 Perm.)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#6D28D9;strokeWidth=1.2;fontFamily=Times New Roman;fontSize=9.6;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="704" y="334" width="265" height="112" as="geometry"/>
+        </mxCell>
+
+        <!-- Column 4: Rigorous Validation Endpoints -->
+        <mxCell id="c4_hdr" value="&lt;b&gt;4. Validation &amp; Evidence&lt;/b&gt;&lt;br&gt;10-Seed 5-Fold Disjoint CV" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3F4F6;strokeColor=#1F2937;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=10.5;align=center;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="20" width="235" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="c4_body" value="&lt;b&gt;Evaluation Protocols:&lt;/b&gt;&lt;br&gt;1. Differential Mimics (PD vs All/Mimics/RIL)&lt;br&gt;2. Brand-A → Brand-B (XSens → Techno., N=144)&lt;br&gt;3. Mobilise-D 3-Protocol (ZS / U-RPA / HRA)&lt;br&gt;4. Walk-Aid, Bout (&gt;10s/&lt;10s) &amp; FoG-STAR&lt;br&gt;5. Frozen gaitndd &amp; 4-Arm PADS Benchmark&lt;br&gt;&lt;br&gt;&lt;b&gt;Statistical &amp; Clinical Rigor:&lt;/b&gt;&lt;br&gt;• 2,000× Subject-Cluster Bootstrap 95% CIs&lt;br&gt;• Holm–Bonferroni Paired DeLong (m = 15)&lt;br&gt;• AUROC, AUPRC, BalAcc, Spec@80, ECE, DCA&lt;br&gt;• Exact Clopper–Pearson &amp; Wilson 95% CIs&lt;br&gt;• TRIPOD+AI &amp; STARD Checklist (Table S5)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#374151;strokeWidth=1.2;fontFamily=Times New Roman;fontSize=9.6;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="84" width="235" height="362" as="geometry"/>
+        </mxCell>
+
+        <!-- Connectors (Explicit orthogonal waypoints, parallel Col 2 fan-in, zero box collisions) -->
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#0072B2;strokeWidth=1.2;" edge="1" source="c1_ta" target="c1_qc" parent="1"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="8" y="136"/><mxPoint x="8" y="464"/></Array></mxGeometry></mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#D55E00;strokeWidth=1.2;" edge="1" source="c1_tb" target="c2_spd" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#CC79A7;strokeWidth=1.2;" edge="1" source="c1_tc" target="c2_aux" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.25;entryX=0;entryY=0.5;strokeColor=#0072B2;strokeWidth=1.2;" edge="1" source="c1_qc" target="c2_hnet" parent="1"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="310" y="441"/><mxPoint x="310" y="136"/></Array></mxGeometry></mxCell>
+        <mxCell id="e5" style="edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.7;strokeColor=#0072B2;strokeWidth=1.2;" edge="1" source="c1_qc" target="c2_spd" parent="1"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="310" y="464"/><mxPoint x="310" y="275"/></Array></mxGeometry></mxCell>
+        <mxCell id="e6" style="edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.75;entryX=0;entryY=0.75;strokeColor=#0072B2;strokeWidth=1.2;" edge="1" source="c1_qc" target="c2_aux" parent="1"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="310" y="487"/><mxPoint x="310" y="389"/></Array></mxGeometry></mxCell>
+        <mxCell id="e7" style="edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=1;entryY=0.25;strokeColor=#004D40;strokeWidth=1.2;" edge="1" source="c2_hnet" target="c2_fuse" parent="1"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="664" y="136"/><mxPoint x="664" y="449"/></Array></mxGeometry></mxCell>
+        <mxCell id="e8" style="edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=1;entryY=0.5;strokeColor=#004D40;strokeWidth=1.2;" edge="1" source="c2_spd" target="c2_fuse" parent="1"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="664" y="254"/><mxPoint x="664" y="469"/></Array></mxGeometry></mxCell>
+        <mxCell id="e9" style="edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=1;entryY=0.75;strokeColor=#004D40;strokeWidth=1.2;" edge="1" source="c2_aux" target="c2_fuse" parent="1"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="664" y="366"/><mxPoint x="664" y="490"/></Array></mxGeometry></mxCell>
+        <mxCell id="e10" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#C2410C;strokeWidth=1.1;" edge="1" source="c1_qc" target="c3_l2a" parent="1"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="155" y="540"/><mxPoint x="692" y="540"/><mxPoint x="692" y="74"/><mxPoint x="836" y="74"/></Array></mxGeometry></mxCell>
+        <mxCell id="e11" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeColor=#C2410C;strokeWidth=1.2;" edge="1" source="c3_l2a" target="c3_l2b" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e12" style="edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#004D40;strokeWidth=1.4;" edge="1" source="c2_fuse" target="c3_l2b" parent="1"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="688" y="469"/><mxPoint x="688" y="262"/></Array></mxGeometry></mxCell>
+        <mxCell id="e13" style="edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0;entryY=0.5;strokeColor=#6D28D9;strokeWidth=1.2;" edge="1" source="c2_fuse" target="c3_l3" parent="1"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="490" y="528"/><mxPoint x="694" y="528"/><mxPoint x="694" y="390"/></Array></mxGeometry></mxCell>
+        <mxCell id="e14" style="edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.2;strokeColor=#C2410C;strokeWidth=1.2;" edge="1" source="c3_l2a" target="c4_body" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e15" style="edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#15803D;strokeWidth=1.4;" edge="1" source="c3_l2b" target="c4_body" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e16" style="edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.5;entryX=0;entryY=0.82;strokeColor=#6D28D9;strokeWidth=1.2;" edge="1" source="c3_l3" target="c4_body" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
