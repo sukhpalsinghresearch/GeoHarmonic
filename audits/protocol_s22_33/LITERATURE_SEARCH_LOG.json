@@ -1,0 +1,569 @@
+{
+  "audit_date": "2026-12-29",
+  "protocol_sections": [
+    "24",
+    "25",
+    "26",
+    "27"
+  ],
+  "search_log": [
+    {
+      "database": "OpenAlex API",
+      "query_id": "Q1_MIMIC_DIFF",
+      "query": "Parkinson wearable inertial gait differential diagnosis mimics",
+      "date": "2026-12-29",
+      "filters": "per-page=25; sort=relevance_score:desc",
+      "total_available": 282,
+      "retrieved": 25,
+      "status": "OK",
+      "access_restrictions": "Open API (abstracts reconstructed from inverted index when publisher allows)"
+    },
+    {
+      "database": "PubMed E-utilities",
+      "query_id": "Q1_MIMIC_DIFF",
+      "query": "(Parkinson[tiab]) AND (wearable[tiab] OR inertial[tiab] OR IMU[tiab]) AND (gait[tiab]) AND (differential[tiab] OR mimic*[tiab] OR orthopedic[tiab] OR stroke[tiab] OR neuropathy[tiab])",
+      "date": "2026-12-29",
+      "filters": "retmax=20",
+      "total_available": 60,
+      "retrieved": 20,
+      "status": "OK",
+      "access_restrictions": "Open API (titles/metadata retrieved; full text varies by PMC OA)"
+    },
+    {
+      "database": "Europe PMC REST API",
+      "query_id": "Q1_MIMIC_DIFF",
+      "query": "Parkinson AND (wearable OR IMU OR inertial) AND gait AND (differential OR mimics OR orthopedic OR neuropathy)",
+      "date": "2026-12-29",
+      "status": "ERROR",
+      "error": "HTTP Error 500: Internal Server Error",
+      "retrieved": 0
+    },
+    {
+      "database": "Crossref REST API",
+      "query_id": "Q1_MIMIC_DIFF",
+      "query": "Parkinson wearable inertial gait differential diagnosis mimics",
+      "date": "2026-12-29",
+      "status": "ERROR",
+      "error": "HTTP Error 429: Too Many Requests",
+      "retrieved": 0
+    },
+    {
+      "database": "arXiv API",
+      "query_id": "Q1_MIMIC_DIFF",
+      "query": "all:Parkinson AND all:gait AND (all:wearable OR all:IMU) AND (all:differential OR all:neurological OR all:orthopedic)",
+      "date": "2026-12-29",
+      "filters": "max_results=12; sortBy=relevance",
+      "retrieved": 6,
+      "status": "OK",
+      "access_restrictions": "Open preprint repository"
+    },
+    {
+      "database": "OpenAlex API",
+      "query_id": "Q2_RIEMANN_SPD",
+      "query": "Riemannian Bures Wasserstein SPD Procrustes gait Parkinson wearable",
+      "date": "2026-12-29",
+      "filters": "per-page=25; sort=relevance_score:desc",
+      "total_available": 1,
+      "retrieved": 1,
+      "status": "OK",
+      "access_restrictions": "Open API (abstracts reconstructed from inverted index when publisher allows)"
+    },
+    {
+      "database": "PubMed E-utilities",
+      "query_id": "Q2_RIEMANN_SPD",
+      "query": "(Riemannian[tiab] OR Bures[tiab] OR Procrustes[tiab] OR SPD[tiab]) AND (gait[tiab] OR Parkinson[tiab] OR accelerometer[tiab] OR wearable[tiab])",
+      "date": "2026-12-29",
+      "filters": "retmax=20",
+      "total_available": 203,
+      "retrieved": 20,
+      "status": "OK",
+      "access_restrictions": "Open API (titles/metadata retrieved; full text varies by PMC OA)"
+    },
+    {
+      "database": "Europe PMC REST API",
+      "query_id": "Q2_RIEMANN_SPD",
+      "query": "(Riemannian OR \"Bures-Wasserstein\" OR Procrustes) AND (gait OR Parkinson OR IMU OR wearable)",
+      "date": "2026-12-29",
+      "status": "ERROR",
+      "error": "HTTP Error 500: Internal Server Error",
+      "retrieved": 0
+    },
+    {
+      "database": "Crossref REST API",
+      "query_id": "Q2_RIEMANN_SPD",
+      "query": "Riemannian Procrustes SPD gait Parkinson wearable",
+      "date": "2026-12-29",
+      "filters": "rows=15",
+      "total_available": 210975,
+      "retrieved": 15,
+      "status": "OK",
+      "access_restrictions": "Open metadata API (full text requires publisher access)"
+    },
+    {
+      "database": "arXiv API",
+      "query_id": "Q2_RIEMANN_SPD",
+      "query": "(all:Riemannian OR all:Wasserstein OR all:Procrustes) AND (all:gait OR all:Parkinson OR all:IMU)",
+      "date": "2026-12-29",
+      "filters": "max_results=12; sortBy=relevance",
+      "retrieved": 12,
+      "status": "OK",
+      "access_restrictions": "Open preprint repository"
+    },
+    {
+      "database": "OpenAlex API",
+      "query_id": "Q3_CONFORMAL_OOD",
+      "query": "conformal prediction out-of-distribution selective prediction Parkinson gait wearable",
+      "date": "2026-12-29",
+      "filters": "per-page=25; sort=relevance_score:desc",
+      "total_available": 243,
+      "retrieved": 25,
+      "status": "OK",
+      "access_restrictions": "Open API (abstracts reconstructed from inverted index when publisher allows)"
+    },
+    {
+      "database": "PubMed E-utilities",
+      "query_id": "Q3_CONFORMAL_OOD",
+      "query": "(\"conformal prediction\"[tiab] OR \"out-of-distribution\"[tiab] OR \"selective prediction\"[tiab] OR abstention[tiab]) AND (Parkinson[tiab] OR gait[tiab] OR wearable[tiab])",
+      "date": "2026-12-29",
+      "filters": "retmax=20",
+      "total_available": 28,
+      "retrieved": 20,
+      "status": "OK",
+      "access_restrictions": "Open API (titles/metadata retrieved; full text varies by PMC OA)"
+    },
+    {
+      "database": "Europe PMC REST API",
+      "query_id": "Q3_CONFORMAL_OOD",
+      "query": "(\"conformal prediction\" OR \"out-of-distribution\" OR \"selective prediction\") AND (Parkinson OR gait OR wearable)",
+      "date": "2026-12-29",
+      "status": "ERROR",
+      "error": "HTTP Error 503: Service Temporarily Unavailable",
+      "retrieved": 0
+    },
+    {
+      "database": "Crossref REST API",
+      "query_id": "Q3_CONFORMAL_OOD",
+      "query": "conformal prediction out-of-distribution Parkinson gait wearable",
+      "date": "2026-12-29",
+      "filters": "rows=15",
+      "total_available": 2279389,
+      "retrieved": 15,
+      "status": "OK",
+      "access_restrictions": "Open metadata API (full text requires publisher access)"
+    },
+    {
+      "database": "arXiv API",
+      "query_id": "Q3_CONFORMAL_OOD",
+      "query": "(\"conformal prediction\" OR \"out-of-distribution\" OR \"selective prediction\") AND (all:Parkinson OR all:gait)",
+      "date": "2026-12-29",
+      "filters": "max_results=12; sortBy=relevance",
+      "retrieved": 12,
+      "status": "OK",
+      "access_restrictions": "Open preprint repository"
+    },
+    {
+      "database": "OpenAlex API",
+      "query_id": "Q4_PADS_VGRF",
+      "query": "PADS smartwatch ground reaction force Parkinson differential atypical Huntington ALS",
+      "date": "2026-12-29",
+      "filters": "per-page=25; sort=relevance_score:desc",
+      "total_available": 1,
+      "retrieved": 1,
+      "status": "OK",
+      "access_restrictions": "Open API (abstracts reconstructed from inverted index when publisher allows)"
+    },
+    {
+      "database": "PubMed E-utilities",
+      "query_id": "Q4_PADS_VGRF",
+      "query": "(smartwatch[tiab] OR PADS[tiab] OR \"ground reaction force\"[tiab]) AND Parkinson[tiab] AND (differential[tiab] OR atypical[tiab] OR Huntington[tiab] OR \"essential tremor\"[tiab])",
+      "date": "2026-12-29",
+      "filters": "retmax=20",
+      "total_available": 21,
+      "retrieved": 20,
+      "status": "OK",
+      "access_restrictions": "Open API (titles/metadata retrieved; full text varies by PMC OA)"
+    },
+    {
+      "database": "Europe PMC REST API",
+      "query_id": "Q4_PADS_VGRF",
+      "query": "(PADS OR smartwatch OR \"ground reaction force\") AND Parkinson AND (differential OR atypical OR Huntington OR ALS)",
+      "date": "2026-12-29",
+      "status": "ERROR",
+      "error": "HTTP Error 503: Service Temporarily Unavailable",
+      "retrieved": 0
+    },
+    {
+      "database": "Crossref REST API",
+      "query_id": "Q4_PADS_VGRF",
+      "query": "smartwatch Parkinson differential diagnosis PADS gait",
+      "date": "2026-12-29",
+      "status": "ERROR",
+      "error": "HTTP Error 429: Too Many Requests",
+      "retrieved": 0
+    },
+    {
+      "database": "arXiv API",
+      "query_id": "Q4_PADS_VGRF",
+      "query": "(all:smartwatch OR all:PADS OR all:VGRF) AND all:Parkinson AND (all:differential OR all:Huntington OR all:atypical)",
+      "date": "2026-12-29",
+      "filters": "max_results=12; sortBy=relevance",
+      "retrieved": 4,
+      "status": "OK",
+      "access_restrictions": "Open preprint repository"
+    },
+    {
+      "database": "OpenAlex API",
+      "query_id": "Q5_COUNTER_CONFOUND",
+      "query": "walking speed age confounding shortcut leakage Parkinson gait machine learning",
+      "date": "2026-12-29",
+      "filters": "per-page=25; sort=relevance_score:desc",
+      "total_available": 10,
+      "retrieved": 10,
+      "status": "OK",
+      "access_restrictions": "Open API (abstracts reconstructed from inverted index when publisher allows)"
+    },
+    {
+      "database": "PubMed E-utilities",
+      "query_id": "Q5_COUNTER_CONFOUND",
+      "query": "(\"walking speed\"[tiab] OR confound*[tiab] OR leakage[tiab] OR shortcut[tiab]) AND (Parkinson[tiab] OR gait[tiab]) AND \"machine learning\"[tiab]",
+      "date": "2026-12-29",
+      "filters": "retmax=20",
+      "total_available": 112,
+      "retrieved": 20,
+      "status": "OK",
+      "access_restrictions": "Open API (titles/metadata retrieved; full text varies by PMC OA)"
+    },
+    {
+      "database": "Europe PMC REST API",
+      "query_id": "Q5_COUNTER_CONFOUND",
+      "query": "(\"walking speed\" OR confounding OR \"data leakage\" OR shortcut) AND (Parkinson OR gait) AND \"machine learning\"",
+      "date": "2026-12-29",
+      "status": "ERROR",
+      "error": "HTTP Error 503: Service Temporarily Unavailable",
+      "retrieved": 0
+    },
+    {
+      "database": "Crossref REST API",
+      "query_id": "Q5_COUNTER_CONFOUND",
+      "query": "confounding data leakage shortcut Parkinson gait machine learning",
+      "date": "2026-12-29",
+      "status": "ERROR",
+      "error": "HTTP Error 429: Too Many Requests",
+      "retrieved": 0
+    },
+    {
+      "database": "arXiv API",
+      "query_id": "Q5_COUNTER_CONFOUND",
+      "query": "(all:confounding OR all:leakage OR all:shortcut OR all:\"walking speed\") AND (all:Parkinson OR all:gait) AND all:\"machine learning\"",
+      "date": "2026-12-29",
+      "filters": "max_results=12; sortBy=relevance",
+      "retrieved": 12,
+      "status": "OK",
+      "access_restrictions": "Open preprint repository"
+    }
+  ],
+  "inaccessible_or_partial_databases": [
+    {
+      "database": "Scopus",
+      "status": "INACCESSIBLE",
+      "reason": "No institutional subscription / API key in environment"
+    },
+    {
+      "database": "Web of Science",
+      "status": "INACCESSIBLE",
+      "reason": "No institutional subscription / API key in environment"
+    },
+    {
+      "database": "Google Scholar",
+      "status": "INACCESSIBLE",
+      "reason": "Automated scraping disallowed / gated; no public API"
+    },
+    {
+      "database": "IEEE Xplore Full-Text PDF",
+      "status": "PARTIAL (metadata via Crossref/OpenAlex only)",
+      "reason": "Paywalled full text (e.g., T1_19, T1_11 require institutional download)"
+    },
+    {
+      "database": "ACM Digital Library Full-Text PDF",
+      "status": "PARTIAL (metadata via Crossref/OpenAlex only)",
+      "reason": "Paywalled full text (e.g., T1_06 requires institutional download)"
+    }
+  ],
+  "snowball_log": [
+    {
+      "seed_key": "T1_12",
+      "label": "Voisard 2025 Clinical Gait",
+      "doi": "10.1038/s41597-025-05959-w",
+      "openalex_id": "W4415428579",
+      "backward_refs_count": 60,
+      "forward_citations_total": 33,
+      "forward_retrieved": 15,
+      "status": "OK"
+    },
+    {
+      "seed_key": "T1_23",
+      "label": "Kirk 2024 Mobilise-D",
+      "doi": "10.1038/s41598-024-51766-5",
+      "openalex_id": "W4391014863",
+      "backward_refs_count": 55,
+      "forward_citations_total": 118,
+      "forward_retrieved": 15,
+      "status": "OK"
+    },
+    {
+      "seed_key": "T1_24",
+      "label": "Varghese 2024 PADS",
+      "doi": "10.1038/s41531-023-00625-7",
+      "openalex_id": "W4390611263",
+      "backward_refs_count": 53,
+      "forward_citations_total": 105,
+      "forward_retrieved": 15,
+      "status": "OK"
+    },
+    {
+      "seed_key": "REF_RODRIGUES2019",
+      "label": "Rodrigues 2019 RPA",
+      "doi": "10.1109/TBME.2018.2889705",
+      "openalex_id": "W2906104384",
+      "backward_refs_count": 47,
+      "forward_citations_total": 326,
+      "forward_retrieved": 15,
+      "status": "OK"
+    },
+    {
+      "seed_key": "REF_BHATIA2019",
+      "label": "Bhatia 2019 Bures-Wasserstein",
+      "doi": "10.1016/j.exmath.2018.01.002",
+      "openalex_id": "W2771202495",
+      "backward_refs_count": 35,
+      "forward_citations_total": 611,
+      "forward_retrieved": 15,
+      "status": "OK"
+    },
+    {
+      "seed_key": "REF_BARBER2021",
+      "label": "Barber 2021 CV+",
+      "doi": "10.1214/20-aos1965",
+      "openalex_id": "W2943913950",
+      "backward_refs_count": 31,
+      "forward_citations_total": 904,
+      "forward_retrieved": 15,
+      "status": "OK"
+    },
+    {
+      "seed_key": "T1_47",
+      "label": "Chaibub Neto 2019 Permutation",
+      "doi": "10.1038/s41746-019-0178-x",
+      "openalex_id": "W2980175514",
+      "backward_refs_count": 24,
+      "forward_citations_total": 132,
+      "forward_retrieved": 15,
+      "status": "OK"
+    }
+  ],
+  "stopping_criteria": "Fixed 1-hop backward/forward snowballing (15 newest forward citations per seed) on 7 foundational seed DOIs; no arbitrary total-paper quota applied during concept decomposition. Further 2-hop expansion flagged under HUMAN_REVIEW_REQUIRED.",
+  "deduplication": "Exact normalized DOI match first, fallback to lowercase alphanumeric title prefix (90 chars). Preprint and published records sharing DOI/title merged with preprint_version_note.",
+  "counts": {
+    "raw_retrieved": 343,
+    "deduplicated": 327,
+    "already_in_references_bib": 4,
+    "screening": {
+      "relevant": 46,
+      "potentially_relevant": 61,
+      "uncertain": 20,
+      "irrelevant": 200
+    },
+    "new_relevant_competitors": 44,
+    "excluded_inventory_count": 200,
+    "excluded_audit_sample_count": 20
+  },
+  "inclusion_criteria": [
+    "Human PD or neurodegenerative/orthopedic gait/mobility screening, differential diagnosis, or severity evaluation using wearable sensors (IMU, smartwatch, VGRF insoles), OR foundational methodological papers on Riemannian/Bures-Wasserstein/Procrustes alignment, conformal prediction/OOD/shift, or confounder/leakage auditing."
+  ],
+  "exclusion_criteria": [
+    "Non-human/animal/robotic exoskeleton control studies, imaging-only/molecular-only studies without wearable or foundational-method transfer, and articles lacking PD/gait + wearable/methodological overlap."
+  ],
+  "excluded_audit_sample_20": [
+    {
+      "title": "Stepping up to meet the challenge of freezing of gait in Parkinson\u2019s disease",
+      "year": 2022,
+      "doi": "10.1186/s40035-022-00298-x",
+      "source": [
+        "OpenAlex"
+      ],
+      "reason": "Does not meet combined PD/gait + wearable/methodological inclusion criteria"
+    },
+    {
+      "title": "Why Use Immersive Virtual Reality to Assess Gait in Functional Motor Disorders?",
+      "year": 2026,
+      "doi": "10.1002/mds.70444",
+      "source": [
+        "PubMed"
+      ],
+      "reason": "Does not meet combined PD/gait + wearable/methodological inclusion criteria"
+    },
+    {
+      "title": "DNA Methylation of the SNCA Intron\u00a01 and Alpha-Synuclein Expression in the CD45+ Blood Cells in Parkinson's Disease.",
+      "year": 2026,
+      "doi": "10.1134/s0006297926601735",
+      "source": [
+        "PubMed"
+      ],
+      "reason": "Does not meet combined PD/gait + wearable/methodological inclusion criteria"
+    },
+    {
+      "title": "Geo-Mamba: Geometry-informed state-space learning of functional brain organization.",
+      "year": 2026,
+      "doi": "10.1016/j.media.2026.104081",
+      "source": [
+        "PubMed"
+      ],
+      "reason": "Does not meet combined PD/gait + wearable/methodological inclusion criteria"
+    },
+    {
+      "title": "Manifold-valued image processing with SPD matrices",
+      "year": 2020,
+      "doi": "10.1016/b978-0-12-814725-2.00010-8",
+      "source": [
+        "Crossref"
+      ],
+      "reason": "Does not meet combined PD/gait + wearable/methodological inclusion criteria"
+    },
+    {
+      "title": "Hessian-matching Based Weighting for Attitude Determination Using Short-Range DoA Measurements with IMU Assistance",
+      "year": 2026,
+      "doi": "",
+      "source": [
+        "arXiv"
+      ],
+      "reason": "Does not meet combined PD/gait + wearable/methodological inclusion criteria"
+    },
+    {
+      "title": "Deep neurobehavioral phenotyping uncovers neural fingerprints of locomotor deficits in Parkinson\u2019s disease",
+      "year": 2026,
+      "doi": "10.1038/s41531-026-01280-4",
+      "source": [
+        "OpenAlex"
+      ],
+      "reason": "Out-of-scope domain (non-wearable-gait / non-human / imaging-only)"
+    },
+    {
+      "title": "Cross-Species Transfer Learning Enables Automated Vigilance-State Classification and Detection of Trazodone Effects on Polysomnography in Dogs.",
+      "year": 2026,
+      "doi": "10.3390/s26237400",
+      "source": [
+        "PubMed"
+      ],
+      "reason": "Does not meet combined PD/gait + wearable/methodological inclusion criteria"
+    },
+    {
+      "title": "Synergy of postural adaptation and exteroception for robust CPG-driven quadrupedal locomotion.",
+      "year": 2026,
+      "doi": "10.1038/s41598-026-55491-z",
+      "source": [
+        "PubMed"
+      ],
+      "reason": "Out-of-scope domain (non-wearable-gait / non-human / imaging-only)"
+    },
+    {
+      "title": "Reliable Medical Image Classification Through Out-of-Distribution Detection, Uncertainty Quantification, and Conformal Prediction: A Benchmark on MedMNIST",
+      "year": 2026,
+      "doi": "10.2139/ssrn.7598822",
+      "source": [
+        "Crossref"
+      ],
+      "reason": "Does not meet combined PD/gait + wearable/methodological inclusion criteria"
+    },
+    {
+      "title": "HybridDualPathNet: Cross-Fusion Attention of EfficientNetV2 and Swin Transformer for Brain MRI Classification of Alzheimer's and Parkinson's Disease",
+      "year": 2026,
+      "doi": "",
+      "source": [
+        "arXiv"
+      ],
+      "reason": "Out-of-scope domain (non-wearable-gait / non-human / imaging-only)"
+    },
+    {
+      "title": "Differential, Stage Dependent Detection of Peptidylarginine Deiminases and Protein Deimination in Lewy Body Diseases-Findings from a Pilot Study.",
+      "year": 2022,
+      "doi": "10.3390/ijms232113117",
+      "source": [
+        "PubMed"
+      ],
+      "reason": "Out-of-scope domain (non-wearable-gait / non-human / imaging-only)"
+    },
+    {
+      "title": "Artificial intelligence in Parkinson's disease: A critical review of multimodal biomarkers, validation, and clinical translation",
+      "year": 2026,
+      "doi": "10.1016/j.imu.2026.101824",
+      "source": [
+        "OpenAlex",
+        "OpenAlex_ForwardSnowball"
+      ],
+      "reason": "Does not meet combined PD/gait + wearable/methodological inclusion criteria"
+    },
+    {
+      "title": "Sex- and age-specific risk factors for possible sarcopenic obesity in community-dwelling older adults: a cross-sectional study.",
+      "year": 2026,
+      "doi": "10.1186/s12877-026-08088-0",
+      "source": [
+        "PubMed"
+      ],
+      "reason": "Does not meet combined PD/gait + wearable/methodological inclusion criteria"
+    },
+    {
+      "title": "A Labeled Accelerometry Dataset of Steps and Postures Across Diverse Mobility and Frailty Levels in Older Adults in a Hospital Setting",
+      "year": 2026,
+      "doi": "10.1038/s41597-026-08781-0",
+      "source": [
+        "OpenAlex_ForwardSnowball"
+      ],
+      "reason": "Does not meet combined PD/gait + wearable/methodological inclusion criteria"
+    },
+    {
+      "title": "Artificial Intelligence in Neurology: A Critical Narrative Review of Clinical Evidence, Translation, and Responsible Implementation",
+      "year": 2026,
+      "doi": "10.1002/brb3.71873",
+      "source": [
+        "OpenAlex_ForwardSnowball"
+      ],
+      "reason": "Does not meet combined PD/gait + wearable/methodological inclusion criteria"
+    },
+    {
+      "title": "This Person Does Not Exist: Synthetic-Subject Augmentation for Cross-Subject EEG Decoding",
+      "year": 2026,
+      "doi": "10.48550/arxiv.2612.12179",
+      "source": [
+        "OpenAlex_ForwardSnowball"
+      ],
+      "reason": "Does not meet combined PD/gait + wearable/methodological inclusion criteria"
+    },
+    {
+      "title": "Reciprocal Lie-Trotter limits for alternative means of positive definite matrices",
+      "year": 2026,
+      "doi": "10.5281/zenodo.25416354",
+      "source": [
+        "OpenAlex_ForwardSnowball"
+      ],
+      "reason": "Does not meet combined PD/gait + wearable/methodological inclusion criteria"
+    },
+    {
+      "title": "Leakage-aware evaluation and reference-anchored learning for cross-study generalisation in materials informatics: a low-carbon concrete case study",
+      "year": 2026,
+      "doi": "10.21203/rs.3.rs-12095230/v1",
+      "source": [
+        "OpenAlex_ForwardSnowball"
+      ],
+      "reason": "Does not meet combined PD/gait + wearable/methodological inclusion criteria"
+    },
+    {
+      "title": "\u0130mgelenen konu\u015fma EEG s\u0131n\u0131fland\u0131rmas\u0131nda pencere d\u00fczeyinde veri s\u0131z\u0131nt\u0131s\u0131n\u0131n nicel analizi",
+      "year": 2026,
+      "doi": "10.70700/bjea.2084502",
+      "source": [
+        "OpenAlex_ForwardSnowball"
+      ],
+      "reason": "Does not meet combined PD/gait + wearable/methodological inclusion criteria"
+    }
+  ]
+}

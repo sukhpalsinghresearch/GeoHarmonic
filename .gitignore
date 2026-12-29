@@ -1,0 +1,47 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+.mypy_cache/
+.ruff_cache/
+
+# Raw / derived patient datasets (never commit raw clinical data)
+data/
+raw_data/
+*.mat
+*.edf
+*.gdf
+*.bdf
+*.npz
+*.pt
+*.pth
+*.ckpt
+
+# Credentials & local environment
+.env
+.env.*
+*.key
+*.pem
+.venv/
+venv/
+
+# LaTeX build artefacts
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/

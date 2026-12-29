@@ -1,0 +1,397 @@
+{
+  "exploratory_warning": "Citation network sparsity is exploratory evidence only; weak inter-community links reflect distinct disciplines and do NOT automatically imply valid research gaps.",
+  "n_nodes": 46,
+  "n_internal_citation_edges": 21,
+  "nodes": [
+    {
+      "id": "REF_BARBER2021",
+      "year": 2021,
+      "community": "Conformal, OOD & Shift",
+      "title": "Predictive inference with the jackknife+"
+    },
+    {
+      "id": "REF_BELLANCA2013",
+      "year": 2013,
+      "community": "Biomechanics & Harmonics",
+      "title": "Harmonic ratios: A quantification of step to step symmetry"
+    },
+    {
+      "id": "REF_BHATIA2019",
+      "year": 2018,
+      "community": "SPD / Riemannian OT",
+      "title": "On the Bures--Wasserstein distance between positive definite matrices"
+    },
+    {
+      "id": "REF_CHEN2010",
+      "year": 2010,
+      "community": "SPD / Riemannian OT",
+      "title": "Shrinkage Algorithms for MMSE Covariance Estimation"
+    },
+    {
+      "id": "REF_DELONG1988",
+      "year": 1988,
+      "community": "Conformal, OOD & Shift",
+      "title": "Comparing the Areas under Two or More Correlated Receiver Operating Characterist"
+    },
+    {
+      "id": "REF_FRENKEL2005",
+      "year": 2005,
+      "community": "Biomechanics & Harmonics",
+      "title": "Effect of gait speed on gait rhythmicity in Parkinson's disease: variability of "
+    },
+    {
+      "id": "REF_GOLDBERGER2000",
+      "year": 2000,
+      "community": "Cohorts, Auditing & Reporting",
+      "title": "PhysioBank, PhysioToolkit, and PhysioNet: Components of a New Research Resource "
+    },
+    {
+      "id": "REF_HAUSDORFF2000",
+      "year": 2000,
+      "community": "Biomechanics & Harmonics",
+      "title": "Dynamic markers of altered gait rhythm in amyotrophic lateral sclerosis"
+    },
+    {
+      "id": "REF_ISMAILFAWAZ2020",
+      "year": 2020,
+      "community": "Deep Gait & Benchmark Models",
+      "title": "InceptionTime: Finding AlexNet for time series classification"
+    },
+    {
+      "id": "REF_LIPTON2018",
+      "year": 2018,
+      "community": "Conformal, OOD & Shift",
+      "title": "Detecting and Correcting for Label Shift with Black Box Predictors"
+    },
+    {
+      "id": "REF_NIE2023",
+      "year": 2023,
+      "community": "Deep Gait & Benchmark Models",
+      "title": "A Time Series is Worth 64 Words: Long-term Forecasting with Transformers"
+    },
+    {
+      "id": "REF_SCHAFER2015",
+      "year": 2015,
+      "community": "Deep Gait & Benchmark Models",
+      "title": "The BOSS is concerned with time series classification in the presence of noise"
+    },
+    {
+      "id": "REF_SONG2012",
+      "year": 2012,
+      "community": "SPD / Riemannian OT",
+      "title": "Feature selection via dependence maximization"
+    },
+    {
+      "id": "REF_VANHEES2014",
+      "year": 2014,
+      "community": "Cohorts, Auditing & Reporting",
+      "title": "Autocalibration of accelerometer data for free-living physical activity assessme"
+    },
+    {
+      "id": "REF_ZIJLSTRA2003",
+      "year": 2003,
+      "community": "Biomechanics & Harmonics",
+      "title": "Assessment of spatio-temporal gait parameters from trunk accelerations during hu"
+    },
+    {
+      "id": "T1_01",
+      "year": 2026,
+      "community": "Cohorts, Auditing & Reporting",
+      "title": "A multi-level annotated sensor dataset of gait freezing manifestations and sever"
+    },
+    {
+      "id": "T1_04",
+      "year": 2026,
+      "community": "Cohorts, Auditing & Reporting",
+      "title": "Wearable-sensor based walking and non-walking measures as progression markers in"
+    },
+    {
+      "id": "T1_05",
+      "year": 2026,
+      "community": "Deep Gait & Benchmark Models",
+      "title": "MSPA-Net for Differential Diagnosis of Complex Pathological Gait Using a Public "
+    },
+    {
+      "id": "REF_ALHARTHI2026",
+      "year": 2026,
+      "community": "Deep Gait & Benchmark Models",
+      "title": "Explainable Gait Multi-Anchor Space-Aware Temporal Convolutional Networks for Ga"
+    },
+    {
+      "id": "T1_06",
+      "year": 2026,
+      "community": "Deep Gait & Benchmark Models",
+      "title": "FM-FoG: A Real-Time Foundation Model-based Wearable System for Freezing-of-Gait "
+    },
+    {
+      "id": "T1_11",
+      "year": 2026,
+      "community": "Deep Gait & Benchmark Models",
+      "title": "TF-GaitDT$^2$: Trustworthy Personalized Federated Gait Twin Learning Under Heter"
+    },
+    {
+      "id": "T1_12",
+      "year": 2025,
+      "community": "Cohorts, Auditing & Reporting",
+      "title": "A Dataset of Clinical Gait Signals with Wearable Sensors from Healthy, Neurologi"
+    },
+    {
+      "id": "T1_13",
+      "year": 2025,
+      "community": "Cohorts, Auditing & Reporting",
+      "title": "A systematic review of real-world gait-related digital mobility outcomes in Park"
+    },
+    {
+      "id": "T1_19",
+      "year": 2025,
+      "community": "Deep Gait & Benchmark Models",
+      "title": "Federated Transferring Multi-Channel CNN for Diagnosis of Parkinson's Disease Un"
+    },
+    {
+      "id": "T1_21",
+      "year": 2026,
+      "community": "Deep Gait & Benchmark Models",
+      "title": "PDWearML: Leveraging Daily Activities for Fast Parkinson's Disease Severity Asse"
+    },
+    {
+      "id": "T1_23",
+      "year": 2024,
+      "community": "Cohorts, Auditing & Reporting",
+      "title": "Mobilise-D insights to estimate real-world walking speed in multiple conditions "
+    },
+    {
+      "id": "T1_24",
+      "year": 2024,
+      "community": "Cohorts, Auditing & Reporting",
+      "title": "Machine Learning in the Parkinson's disease smartwatch (PADS) dataset"
+    },
+    {
+      "id": "T1_25",
+      "year": 2024,
+      "community": "Biomechanics & Harmonics",
+      "title": "Wearable sensor-based quantitative gait analysis in Parkinson's disease patients"
+    },
+    {
+      "id": "T1_29",
+      "year": 2024,
+      "community": "Deep Gait & Benchmark Models",
+      "title": "Automatic Detection and Assessment of Freezing of Gait Manifestations"
+    },
+    {
+      "id": "T1_31",
+      "year": 2023,
+      "community": "Cohorts, Auditing & Reporting",
+      "title": "Overview on wearable sensors for the management of Parkinson's disease"
+    },
+    {
+      "id": "T1_38",
+      "year": 2022,
+      "community": "Cohorts, Auditing & Reporting",
+      "title": "Detection and assessment of Parkinson's disease based on gait analysis: A survey"
+    },
+    {
+      "id": "T1_47",
+      "year": 2019,
+      "community": "Cohorts, Auditing & Reporting",
+      "title": "Detecting the impact of subject characteristics on machine learning-based diagno"
+    },
+    {
+      "id": "REF_BLEUZE2022",
+      "year": 2022,
+      "community": "SPD / Riemannian OT",
+      "title": "Tangent space alignment: Transfer learning for Brain--Computer Interface"
+    },
+    {
+      "id": "REF_SAERENS2002",
+      "year": 2002,
+      "community": "Conformal, OOD & Shift",
+      "title": "Adjusting the outputs of a classifier to new a priori probabilities: A simple pr"
+    },
+    {
+      "id": "REF_PENNEC2006",
+      "year": 2006,
+      "community": "SPD / Riemannian OT",
+      "title": "A Riemannian Framework for Tensor Computing"
+    },
+    {
+      "id": "REF_BARACHANT2012",
+      "year": 2012,
+      "community": "SPD / Riemannian OT",
+      "title": "Multiclass Brain--Computer Interface Classification by Riemannian Geometry"
+    },
+    {
+      "id": "REF_PLOTNIK2007",
+      "year": 2007,
+      "community": "Biomechanics & Harmonics",
+      "title": "A new measure for quantifying the bilateral coordination of human gait: effects "
+    },
+    {
+      "id": "REF_HUANG2006",
+      "year": 2007,
+      "community": "Conformal, OOD & Shift",
+      "title": "Correcting Sample Selection Bias by Unlabeled Data"
+    },
+    {
+      "id": "REF_MALAGO2018",
+      "year": 2018,
+      "community": "SPD / Riemannian OT",
+      "title": "Wasserstein Riemannian geometry of Gaussian densities"
+    },
+    {
+      "id": "REF_RICHMAN2000",
+      "year": 2000,
+      "community": "Biomechanics & Harmonics",
+      "title": "Physiological time-series analysis using approximate entropy and sample entropy"
+    },
+    {
+      "id": "REF_RODRIGUES2019",
+      "year": 2019,
+      "community": "SPD / Riemannian OT",
+      "title": "Riemannian Procrustes Analysis: Transfer Learning for Brain--Computer Interfaces"
+    },
+    {
+      "id": "REF_TIBSHIRANI2019",
+      "year": 2019,
+      "community": "Conformal, OOD & Shift",
+      "title": "Conformal Prediction Under Covariate Shift"
+    },
+    {
+      "id": "REF_KIM2022",
+      "year": 2022,
+      "community": "Deep Gait & Benchmark Models",
+      "title": "Reversible Instance Normalization for Accurate Time-Series Forecasting Against D"
+    },
+    {
+      "id": "REF_COLLINS2024",
+      "year": 2024,
+      "community": "Cohorts, Auditing & Reporting",
+      "title": "TRIPOD+AI statement: updated guidance for reporting clinical prediction models t"
+    },
+    {
+      "id": "REF_BOSSUYT2015",
+      "year": 2015,
+      "community": "Cohorts, Auditing & Reporting",
+      "title": "STARD 2015: an updated list of essential items for reporting diagnostic accuracy"
+    },
+    {
+      "id": "REF_RIZZO2016",
+      "year": 2016,
+      "community": "Cohorts, Auditing & Reporting",
+      "title": "Accuracy of clinical diagnosis of Parkinson disease: A systematic review and met"
+    }
+  ],
+  "edges": [
+    {
+      "source": "REF_FRENKEL2005",
+      "target": "REF_HAUSDORFF2000",
+      "relation": "cites"
+    },
+    {
+      "source": "REF_ISMAILFAWAZ2020",
+      "target": "REF_SCHAFER2015",
+      "relation": "cites"
+    },
+    {
+      "source": "T1_01",
+      "target": "T1_29",
+      "relation": "cites"
+    },
+    {
+      "source": "T1_04",
+      "target": "T1_25",
+      "relation": "cites"
+    },
+    {
+      "source": "T1_05",
+      "target": "T1_12",
+      "relation": "cites"
+    },
+    {
+      "source": "T1_05",
+      "target": "REF_ALHARTHI2026",
+      "relation": "cites"
+    },
+    {
+      "source": "REF_ALHARTHI2026",
+      "target": "T1_12",
+      "relation": "cites"
+    },
+    {
+      "source": "T1_13",
+      "target": "T1_23",
+      "relation": "cites"
+    },
+    {
+      "source": "T1_19",
+      "target": "REF_FRENKEL2005",
+      "relation": "cites"
+    },
+    {
+      "source": "T1_19",
+      "target": "T1_47",
+      "relation": "cites"
+    },
+    {
+      "source": "T1_21",
+      "target": "T1_31",
+      "relation": "cites"
+    },
+    {
+      "source": "T1_24",
+      "target": "REF_SCHAFER2015",
+      "relation": "cites"
+    },
+    {
+      "source": "T1_24",
+      "target": "REF_RIZZO2016",
+      "relation": "cites"
+    },
+    {
+      "source": "T1_24",
+      "target": "T1_47",
+      "relation": "cites"
+    },
+    {
+      "source": "T1_25",
+      "target": "T1_38",
+      "relation": "cites"
+    },
+    {
+      "source": "T1_38",
+      "target": "REF_GOLDBERGER2000",
+      "relation": "cites"
+    },
+    {
+      "source": "REF_BLEUZE2022",
+      "target": "REF_BARACHANT2012",
+      "relation": "cites"
+    },
+    {
+      "source": "REF_BLEUZE2022",
+      "target": "REF_BHATIA2019",
+      "relation": "cites"
+    },
+    {
+      "source": "REF_BLEUZE2022",
+      "target": "REF_RODRIGUES2019",
+      "relation": "cites"
+    },
+    {
+      "source": "REF_MALAGO2018",
+      "target": "REF_BHATIA2019",
+      "relation": "cites"
+    },
+    {
+      "source": "REF_RODRIGUES2019",
+      "target": "REF_BARACHANT2012",
+      "relation": "cites"
+    }
+  ],
+  "communities": {
+    "Biomechanics & Harmonics": 7,
+    "Deep Gait & Benchmark Models": 11,
+    "SPD / Riemannian OT": 8,
+    "Conformal, OOD & Shift": 6,
+    "Cohorts, Auditing & Reporting": 14
+  }
+}

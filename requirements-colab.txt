@@ -1,0 +1,16 @@
+# Paper #1 (Wearable Gait) Colab & DGX dependencies
+# Pin numpy<2.0 for fastai / tsai / pyts ABI stability (per AGENTS.md)
+numpy<2.0
+scipy>=1.11
+pandas>=2.0
+polars>=1.0
+scikit-learn>=1.3
+lightgbm>=4.0
+fastai>=2.7
+tsai>=0.3.9
+pyts>=0.13
+tqdm>=4.66
+rich>=13.0
+matplotlib>=3.8
+seaborn>=0.13
+PyWavelets>=1.5

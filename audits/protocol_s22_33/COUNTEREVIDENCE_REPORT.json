@@ -1,0 +1,50 @@
+[
+  {
+    "id": "CE-01",
+    "source": "LIVE nb08_v8_expB_summary.json (2026-12-29, 5 seeds, matched hyperparams)",
+    "finding": "U-HSIC/Orth. FALSIFIED under matched 5-seed protocol: `matched_no_uhsic_orth` beat `matched_full_hnet` on Track A AUROC (0.816 vs 0.804), BalAcc (0.664 vs 0.653), Age>=55 (0.779 vs 0.766), Mob-D Lab 5f (0.469 vs 0.444), and FL>10s 5f (0.626 vs 0.623), while `matched_full_hnet` only edged FL<10s 5f (0.578 vs 0.558).",
+    "impact": "Confirms v64 internal result (0.842 vs 0.829): U-HSIC/Orth. MUST be demoted to a negative ablation in v9."
+  },
+  {
+    "id": "CE-02",
+    "source": "nb04_v6_oof_geoharmonic_v6.json / Table II",
+    "finding": "Simpler single models match GeoHarmonic (0.838): Vanilla Transformer 0.819 (p_Holm=1.000), Full-Harmonic LightGBM 0.818 (p_Holm=1.000, best Spec@80=0.716, ECE=0.032).",
+    "impact": "5-stream stacking has NO statistically significant AUROC win over simpler baselines."
+  },
+  {
+    "id": "CE-03",
+    "source": "nb05_v6_full_results.json (track_a_naive_risk_coverage)",
+    "finding": "Naive margin abstention beats Mondrian conformal on selective accuracy (85.4\u201388.7%), PPV, and 4/5 alpha BalAcc levels (0.05, 0.10, 0.20, 0.25). Conformal BalAcc lift at alpha=0.15 over matched pooled base is +6.6 pp (not +12.2 pp); Acc drops -3.1 pp.",
+    "impact": "Frame conformal honestly around finite-sample/class-conditional structure, not superior risk-coverage efficiency."
+  },
+  {
+    "id": "CE-04",
+    "source": "nb05_v6_full_results.json / Table S6",
+    "finding": "SO(2)-Bures-OT collapses to chance (0.407\u20130.513 AUROC) across all 12 Mobilise-D rows despite leading Track A BalAcc (0.786).",
+    "impact": "Do not claim universal cross-site superiority for Bures-Wasserstein alignment."
+  },
+  {
+    "id": "CE-05",
+    "source": "nb05_v6_full_results.json (mobilise_d)",
+    "finding": "Saerens EM MLLS collapsed to [0.97, 0.03] clip floor on all 3 Mobilise-D splits (true PD 19.0\u201319.8%); frozen GeoHarmonic (HRA+CGSW) had 0.0% PD sensitivity, 0.0% conformal ambiguity, 0.0% sel. PPV, and 0.500 sel. BalAcc.",
+    "impact": "All Mobilise-D deferrals came from Layer-2a OOD gating alone; external sites require local labeled recalibration."
+  },
+  {
+    "id": "CE-06",
+    "source": "nb05_v6_full_results.json (track_b_external, fog_star_offmed)",
+    "finding": "Track B PD vs HD+ALS specificity = 0.0% (0/32) and Ret. Acc = 37.5%; FoG-STAR QC sensitivity = 6.25% (1/16) vs 3/6 QC-failed flagged.",
+    "impact": "Hard operational boundary; dedicated FoG detectors and multi-class models required."
+  },
+  {
+    "id": "CE-07",
+    "source": "nb05_v6_full_results.json (xai_summary, chaibub_neto_audits)",
+    "finding": "HR_V paradox (PD 3.61 > HS 3.25) departs from Bellanca (2013); 5 of 10 age deciles have ZERO PD cases.",
+    "impact": "Effective age-permutation evidence rests only on the 5 older deciles; brand/age stratification needed (Exp F)."
+  },
+  {
+    "id": "CE-08",
+    "source": "nb04_v61_pads_4arms.json",
+    "finding": "PADS +PDNMS coverage dropped from 98.7% (alpha=0.20) to 91.7% (alpha=0.25) due to empty sets {} pooled into 1-coverage.",
+    "impact": "Separate {} from {0,1} (Exp E2)."
+  }
+]

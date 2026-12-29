@@ -1,0 +1,6 @@
+{"ts_utc": "2026-12-29T16:01:29.016799+00:00", "stage": "NB08_V8", "status": "STARTED", "message": "Running v8 ablations ['A', 'B', 'C', 'D', 'E', 'F'] | n_seeds_deep=5, n_seeds_hnet=5", "vram_gb": 0.0, "details": {}}
+{"ts_utc": "2026-12-29T16:03:06.526424+00:00", "stage": "NB02_V6", "status": "STAGED", "message": "Staged clinical_gait from Drive archive clinical_gait_dataset.zip", "vram_gb": 0.0, "details": {}}
+{"ts_utc": "2026-12-29T16:06:33.108656+00:00", "stage": "NB08_V8", "status": "EXP_B_MATCHED_FULL_HNET", "message": "TrA=0.804 Lab5f=0.444 FL>10=0.623 FL<10=0.578", "vram_gb": 0.017, "details": {}}
+{"ts_utc": "2026-12-29T16:09:48.301382+00:00", "stage": "NB08_V8", "status": "EXP_B_MATCHED_NO_UHSIC_ORTH", "message": "TrA=0.816 Lab5f=0.469 FL>10=0.626 FL<10=0.558", "vram_gb": 0.017, "details": {}}
+{"ts_utc": "2026-12-29T16:13:03.674109+00:00", "stage": "NB08_V8", "status": "EXP_B_MATCHED_NO_UHSIC_ONLY", "message": "TrA=0.766 Lab5f=0.459 FL>10=0.625 FL<10=0.534", "vram_gb": 0.017, "details": {}}
+{"ts_utc": "2026-12-29T16:16:18.929944+00:00", "stage": "NB08_V8", "status": "EXP_B_MATCHED_NO_ORTH_ONLY", "message": "TrA=0.790 Lab5f=0.459 FL>10=0.638 FL<10=0.571", "vram_gb": 0.017, "details": {}}

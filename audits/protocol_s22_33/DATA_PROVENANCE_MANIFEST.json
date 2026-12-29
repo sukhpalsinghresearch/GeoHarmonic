@@ -1,0 +1,148 @@
+{
+  "generated_date": "2026-12-29",
+  "cohorts": [
+    {
+      "cohort": "Clinical Gait (Paris)",
+      "source_doi": "10.1038/s41597-025-05959-w",
+      "n_pub": 260,
+      "n_extractable": 260,
+      "n_qc": 260,
+      "n_trials": 1356,
+      "real_vs_transformed": "Real 100 Hz XSens/Technoconcept IMU; zero NaN; SO(3) co-rotation + 20 Hz LPF; 1 non-PD missing age imputed via global nanmedian (disclosed in S4); training-only SO(2) +/-12 deg yaw & [0.88,1.12] gain augmentation.",
+      "license_ethics": "Public de-identified secondary dataset (Scientific Data 2025)."
+    },
+    {
+      "cohort": "Mobilise-D TVS (EU)",
+      "source_doi": "10.1038/s41598-024-51766-5",
+      "n_pub": 108,
+      "n_extractable": 105,
+      "n_qc": 105,
+      "n_trials": 1531,
+      "real_vs_transformed": "Real 100 Hz Dynaport MM+ (3/108 missing extractable LB MAT); van Hees autocalibration on 33 FL files passing static/range guards; guarded deg/s->rad/s (p99.9>6.0); frozen external test.",
+      "license_ethics": "Public de-identified secondary dataset (Scientific Reports 2024)."
+    },
+    {
+      "cohort": "FoG-STAR",
+      "source_doi": "10.1038/s41597-026-06645-1",
+      "n_pub": 22,
+      "n_extractable": 22,
+      "n_qc": 16,
+      "real_vs_transformed": "Real 60 Hz IMU resampled via cubic spline to 100 Hz; 12.74% NaN repaired via linear interpolation (6/22 failed QC); evaluated strictly frozen.",
+      "license_ethics": "Public de-identified secondary dataset (Scientific Data 2026)."
+    },
+    {
+      "cohort": "PhysioNet gaitpdb",
+      "source_doi": "10.1161/01.cir.101.23.e215",
+      "n_pub": 166,
+      "n_extractable": 166,
+      "n_qc": 165,
+      "real_vs_transformed": "Real 100 Hz bilateral VGRF insoles mapped via 5% P95 threshold into 12-col gaitndd schema + 6x6 OAS SPD.",
+      "license_ethics": "PhysioNet open de-identified secondary dataset."
+    },
+    {
+      "cohort": "PhysioNet gaitndd",
+      "source_doi": "10.1152/jappl.2000.88.6.2045",
+      "n_pub": 64,
+      "n_extractable": 64,
+      "n_qc": 63,
+      "real_vs_transformed": "Real 100 Hz bilateral VGRF insoles (PD 15, HD 19, ALS 13, HC 16); frozen external transfer.",
+      "license_ethics": "PhysioNet open de-identified secondary dataset."
+    },
+    {
+      "cohort": "PhysioNet PADS",
+      "source_doi": "10.1038/s41531-023-00625-7",
+      "n_pub": 469,
+      "n_extractable": 469,
+      "n_qc": 469,
+      "real_vs_transformed": "Real 100 Hz bilateral smartwatches (276 PD, 114 DD incl. 15 Atypical, 79 HC) + 30-item PDNMS; 0.5 s trim + l1 gravity removal + 20 Hz LPF; age excluded from Move-Only.",
+      "license_ethics": "Public de-identified secondary dataset (npj PD 2024)."
+    }
+  ],
+  "data_integrity_notes": [
+    "No patient measurements were fabricated, simulated, or synthetically generated.",
+    "Programmatic zero-overlap guards verify disjoint subject IDs across all 6 cohorts.",
+    "Raw source archive checksums live in Google Drive raw_data archives (not mirrored locally); all locally stored checkpoints, logs, code, and manuscripts are SHA-256 checksummed below."
+  ],
+  "local_artifact_sha256": [
+    {
+      "path": "manuscript/paper1_ieee_jbhi_8page_v8.tex",
+      "bytes": 52346,
+      "sha256": "4f82a16465ae5e88c95c929f6ebf6e7aa5bf946d9a09290dd4134da6a688ed90"
+    },
+    {
+      "path": "manuscript/paper1_ieee_jbhi_8page_v8.pdf",
+      "bytes": 699273,
+      "sha256": "d8dc4a77eaf39b27494f277d6907d086be0cfc6281ade8110c4f4402ac117b6b"
+    },
+    {
+      "path": "manuscript/supplementary_ieee_jbhi_8page_v8.tex",
+      "bytes": 33573,
+      "sha256": "6df9281a8c456218080c3a258ee8097dc14487ba02e49dae601273ef4fb1c7b0"
+    },
+    {
+      "path": "manuscript/supplementary_ieee_jbhi_8page_v8.pdf",
+      "bytes": 447932,
+      "sha256": "21f82414eac79d3b47a22beb13443d9d6c8641b56be4eb081ecee266fadde73f"
+    },
+    {
+      "path": "manuscript/references.bib",
+      "bytes": 19474,
+      "sha256": "8bb4d2b678a8d4a613de83802c8d37a28f94b21aa3f5a5ebaeb86fb46775a128"
+    },
+    {
+      "path": "manuscript/MASTER_AUDIT_REPORT.md",
+      "bytes": 39989,
+      "sha256": "040b657253d1cdf57de8f22efb20547f515a0b3ba82dd578e4f81f4ab179c688"
+    },
+    {
+      "path": "src/papers/paper1_gait/v8_reviewer_ablations.py",
+      "bytes": 75385,
+      "sha256": "762e0628bbf54e8449de1d04268b2baf4c95c091a31974f9372e594543513655"
+    },
+    {
+      "path": "notebooks/paper1_gait/08_v8_reviewer_ablations.ipynb",
+      "bytes": 108033,
+      "sha256": "df777e9ce1d019dddda363f85d073661dbb4028a2e8ce16a7bdeb6cfd40f238e"
+    },
+    {
+      "path": "results/paper1_gait/v64_final_ablation_results.json",
+      "bytes": 126224,
+      "sha256": "9512c0621710710e7de8f4f5961aaa1bffc0039bedd146e33f3795326416cd54"
+    },
+    {
+      "path": "results/paper1_gait/checkpoints_audit/nb03_v6_pads_baseline_summary.json",
+      "bytes": 3079,
+      "sha256": "089b9737e76f86a976b14f4735f846bd160edf4a029b39e0e6b7b2e0336330d5"
+    },
+    {
+      "path": "results/paper1_gait/checkpoints_audit/nb04_v61_geoharmonic_stack.json",
+      "bytes": 34376,
+      "sha256": "a17469977cdc627784dea1bf14999d1dcc8741f94f7e1f7ab1cfb73a6c675eec"
+    },
+    {
+      "path": "results/paper1_gait/checkpoints_audit/nb04_v61_pads_4arms.json",
+      "bytes": 114421,
+      "sha256": "68b905d5a0b2d4bfb0e3072e5eb9937172a9a096d8479101df80bdf2793faf56"
+    },
+    {
+      "path": "results/paper1_gait/checkpoints_audit/nb04_v6_oof_geoharmonic_v6.json",
+      "bytes": 34917,
+      "sha256": "e5ed9808248d8c111dd0e139ff64fc3a465c7ae9a294d467557d6b3d6991b46b"
+    },
+    {
+      "path": "results/paper1_gait/checkpoints_audit/nb05_v6_full_results.json",
+      "bytes": 443831,
+      "sha256": "41004729199080bb5f06373a116b6552a424038f7fbdf9844be2d7fb96c8bccc"
+    },
+    {
+      "path": "results/paper1_gait/checkpoints_audit/nb08_v8_expB_summary.json",
+      "bytes": 13248,
+      "sha256": "e52d2b20b4432f36c01833c73fa5abd1921d9f1f29fe6fcb97a6476eab4b35c3"
+    },
+    {
+      "path": "results/paper1_gait/checkpoints_audit/execution_log_v8_ablations.jsonl",
+      "bytes": 1215,
+      "sha256": "ea6adda7476856054abc922bbd706039f13c3923fd15ceb8b613dfc8fd7a867c"
+    }
+  ]
+}

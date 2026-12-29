@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software or reproducible benchmark suite, please cite the accompanying IEEE JBHI manuscript."
+title: "GeoHarmonic: Physics-Constrained Riemannian-Harmonic Gait Analysis and Conformal Selective Screening for Parkinson's Disease"
+version: "8.0.0"
+date-released: "2026-12-29"
+license: MIT
+authors:
+  - family-names: Singh
+    given-names: Sukhpal
+    affiliation: "Department of Computer Science and Engineering, Thapar Institute of Engineering and Technology, Patiala, India"
+  - family-names: Pannu
+    given-names: Husanbir Singh
+    affiliation: "Department of Computer Science and Engineering, Thapar Institute of Engineering and Technology, Patiala, India"
+  - family-names: Saini
+    given-names: Poonam
+    affiliation: "Department of Computer Science and Engineering, Punjab Engineering College, Chandigarh, India"
+keywords:
+  - Parkinson's disease
+  - wearable sensors
+  - gait biomechanics
+  - Riemannian geometry
+  - Bures-Wasserstein optimal transport
+  - conformal prediction
+  - out-of-distribution detection
+  - differential diagnosis

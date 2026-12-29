@@ -1,0 +1,47 @@
+[
+  {
+    "component": "Bout-local SO(3) co-rotation + jerk",
+    "existing_work": "Zijlstra-Hof (2003) AP axis; Bellanca (2013) HR; REINS (arXiv 2026 preprint) inertia geometry",
+    "unresolved": "Controlled raw-vs-SO(3) & jerk co-rotation impact across multi-brand IMU mimics",
+    "why_matters": "Determines whether physics alignment prevents cross-brand degradation",
+    "our_approach": "Rayleigh-quotient SO(3) frame co-rotating acc, jerk, gyro (Eq. 1)",
+    "required_experiment": "Notebook 08 Exp A (raw vs grav-only vs unrot-jerk vs full SO(3); patched & queued)",
+    "novelty_class": "incremental / evaluative (pending Exp A proof)"
+  },
+  {
+    "component": "5-stream GeoHarmonic fusion",
+    "existing_work": "MSPA-Net (2026), G-MASA-TCN (2026), InceptionTime, PatchTST-1D, LightGBM",
+    "unresolved": "Joint ranking + calibration + mimic trade-offs under subject-disjoint evaluation",
+    "why_matters": "Prevents single-metric model selection on imbalanced clinical cohorts",
+    "our_approach": "Class-unweighted L2 logit stacker over 5 diverse streams (Eq. 8)",
+    "required_experiment": "Track A 16-model benchmark + Notebook 08 Exp D (2-level nested CV & fp32 baselines)",
+    "novelty_class": "evaluative / application-specific (p_Holm >= 0.628 vs simpler models)"
+  },
+  {
+    "component": "SO3-SW-HNet with U-HSIC & orthogonality",
+    "existing_work": "Song et al. (2012) U-HSIC; domain-invariant representation learning",
+    "unresolved": "Whether confounder-penalty improves unseen-hospital gait generalization",
+    "why_matters": "Confirms if added loss complexity helps rather than hurts transfer",
+    "our_approach": "Within non-HS stratum U-HSIC + Frobenius orthogonality (Eqs. 4\u20135)",
+    "required_experiment": "Notebook 08 Exp B (DONE today \u2014 FALSIFIED benefit!)",
+    "novelty_class": "negative empirical finding (DEMOTE from novelty claims in v9)"
+  },
+  {
+    "component": "SO(2)-Bures-OT & MB-AIMNet transfer",
+    "existing_work": "Bhatia (2019), Malag\u00f2 (2018), Barachant (2012), Rodrigues (2019) RPA",
+    "unresolved": "Bounded Procrustes + HRA limits under severe hospital case-mix shift",
+    "why_matters": "Tests when Riemannian transport works vs collapses",
+    "our_approach": "Isometric BW tangent + bounded |theta|<=25 deg + multi-band AIM (Eqs. 6\u20137)",
+    "required_experiment": "Notebook 08 Exp C & E (single-factor Procrustes + paired N=30 HRA CI)",
+    "novelty_class": "empirical / application-specific (strong Track A BalAcc; chance on Mob-D)"
+  },
+  {
+    "component": "CGSW (OOD + Conformal auditing)",
+    "existing_work": "Barber (2021) CV+, Tibshirani (2019), Huang (2006) KMM, Saerens (2002) MLLS; 2026 conformal clinical papers",
+    "unresolved": "Honest selective-risk vs naive-margin & unseen-comorbidity shift auditing in gait",
+    "why_matters": "Exposes confident mimic/OOD errors and MLLS collapse before clinical claims",
+    "our_approach": "PCA-Mahalanobis + fold-disjoint conformal + KMM/MLLS stress test (Eq. 9)",
+    "required_experiment": "Track A naive comparator (done) + Notebook 08 Exp E (standalone LGBM/Bures CGSW & PADS {})",
+    "novelty_class": "evaluative / empirical"
+  }
+]

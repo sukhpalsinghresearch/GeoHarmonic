@@ -1,0 +1,37 @@
+[
+  {
+    "claim": "18-20% PD diagnostic revision rate",
+    "primary_or_secondary": "REF_RIZZO2016 (meta-analysis, Neurology 2016)",
+    "risk": "Low (established consensus review; cite primary autopsy series if needed)"
+  },
+  {
+    "claim": "SO(3) Rayleigh-quotient AP axis & Bellanca 20-HR",
+    "primary_or_secondary": "REF_ZIJLSTRA2003, REF_BELLANCA2013 (primary)",
+    "risk": "Medium (HR_V paradox PD 3.61 > HS 3.25 in Clinical Gait contradicts Bellanca classical reduction)"
+  },
+  {
+    "claim": "Bures-Wasserstein tangent isometry & GL(d) AIM",
+    "primary_or_secondary": "REF_BHATIA2019, REF_MALAGO2018, REF_PENNEC2006 (primary math)",
+    "risk": "Low (independently proved in Supp S1.A/B & unit-tested <1e-7)"
+  },
+  {
+    "claim": "Conformal finite-sample weighted exchangeability",
+    "primary_or_secondary": "REF_BARBER2021, REF_TIBSHIRANI2019 (primary math)",
+    "risk": "High if misstated (heuristic omega_med + external mondrian=False + MLLS clip relax theorem)"
+  },
+  {
+    "claim": "Track A 16-model benchmark & mimic claims",
+    "primary_or_secondary": "Single cohort: T1_12 Clinical Gait (N=260, N_PD=24)",
+    "risk": "High benchmark concentration (T1_12, T1_05, REF_ALHARTHI2026 all reuse the same 260-subject Paris cohort)"
+  },
+  {
+    "claim": "PADS differential smartwatch claims",
+    "primary_or_secondary": "Single cohort: T1_24 PADS (N=469)",
+    "risk": "Medium (NeuroEdge-X 2026 also targets PADS/smartwatch \u2014 compare before v9)"
+  },
+  {
+    "claim": "U-HSIC invariance improves FL transfer",
+    "primary_or_secondary": "Earlier NB04 confounded checkpoint (invalidated)",
+    "risk": "CRITICAL \u2014 FALSIFIED by live nb08_v8_expB_summary.json! Demote claim in v9."
+  }
+]
