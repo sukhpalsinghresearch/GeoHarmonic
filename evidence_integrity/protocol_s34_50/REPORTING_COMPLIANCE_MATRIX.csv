@@ -1,0 +1,15 @@
+Framework,Item,Applicable,Section_Page,Evidence,Status,Deficiency,Action,Limitation
+TRIPOD+AI 2024,Title & Structured Abstract,Yes,p. 1,"Title, 231-w 5-part abstract",SATISFIED,None,—,—
+TRIPOD+AI 2024,Data Sources & Eligibility,Yes,"Sec III-A, Table I (p. 2–3)","6 public cohorts, N=1,089/1,078",SATISFIED,Paris med/UPDRS-III missing,Disclosed in Sec III-A,Public metadata limit
+TRIPOD+AI 2024,Predictors & Preprocessing,Yes,Sec III-B (p. 2–3),"SI guard, LPF, SO(3) Eqs. 1–3",SATISFIED,Raw-vs-SO(3) 16-model sweep pending,NB08 Exp A queued,Optional follow-up
+TRIPOD+AI 2024,Sample Size Justification,Yes,"Sec V (p. 7), Protocol S43",Fixed N_PD=24; MDE 0.11–0.20,PARTIALLY SATISFIED,Low EPV (4.8) for stacker,Regularized C=0.15 + honest CI,Requires larger multi-site cohort
+TRIPOD+AI 2024,Missing Data Handling,Yes,"Table I, Supp S4",FoG-STAR 12.74% NaN; 1 age imputed,SATISFIED,None,—,—
+TRIPOD+AI 2024,Validation & Leakage Control,Yes,"Sec III-D, Supp S4","Zero overlap, subject-disjoint splits",PARTIALLY SATISFIED,Stacked OOF vs 2-level nested CV,Disclosed explicitly,NB08 Exp D queued
+TRIPOD+AI 2024,Calibration & Clinical Utility,Yes,"Table II/III, Fig. S2","ECE=0.028, Brier=0.069, DCA",SATISFIED,None,—,—
+TRIPOD+AI 2024,External Evaluation & Shift,Yes,"Sec IV-C, Table III, S6","Frozen Mob-D, FoG-STAR, gaitndd",SATISFIED,0.0% frozen sens. / MLLS collapse,Disclosed transparently,Needs local recalibration
+TRIPOD+AI 2024,Open Code & Reproducibility,Yes,"p. 1, p. 8",MIT GitHub `GeoHarmonic` + tests,SATISFIED,None,—,—
+STARD-AI 2025,Reference Standard & Index Test,Yes,"Sec III-A, Supp S4",Exact PADS 276/114/79 isolation,SATISFIED,No autopsy confirmation,Rizzo 2016 ceiling noted,Secondary cohort limit
+STARD-AI 2025,2x2 Confusion Matrices & CIs,Yes,"Supp Fig. S1, Table S1/S3",Raw TN/FP/FN/TP + Clopper-Pearson,SATISFIED,None,—,—
+STARD-AI 2025,Subgroup / Confounder Audit,Yes,"Sec IV-B, Fig. 3d, Table S2",10-bin Chaibub Neto + Age>=55,SATISFIED,5/10 empty PD age deciles,Disclosed honestly,Older-bin focus
+STARD-AI 2025,Indeterminate / Deferred Cases,Yes,"Sec IV-D, Fig. 4–5, Table S3","Ambiguous {0,1} & OOD counts",SATISFIED,Naive margin comparator beats Acc,Disclosed explicitly,—
+STARD-AI 2025,AI-Use Disclosure (Portal),Yes,Submission portal,Zero AI mentions inside paper,UNVERIFIABLE,Human author completes portal box,Flagged in HUMAN_REVIEW,Author responsibility

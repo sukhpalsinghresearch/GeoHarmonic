@@ -1,0 +1,47 @@
+BibKey,Year,Venue,Mimic/DD,SO(3)/Frame,Riemannian/SPD,Calibration/DCA,Conformal/OOD,Confounder Audit,Cross-Site Frozen
+REF_BARBER2021,2021,The Annals of Statistics,Y,N,N,N,Y,N,N
+REF_BELLANCA2013,2013,Journal of Biomechanics,N,Y,N,N,N,N,N
+REF_BHATIA2019,2019,Expositiones Mathematicae,N,N,Y,N,N,N,N
+REF_CHEN2010,2010,IEEE Transactions on Signal Processi,N,N,Y,N,N,Y,N
+REF_DELONG1988,1988,Biometrics,N,N,N,N,N,N,N
+REF_FRENKEL2005,2005,Journal of NeuroEngineering and Reha,N,N,N,N,N,Y,N
+REF_GOLDBERGER2000,2000,Circulation,Y,N,N,N,N,N,N
+REF_HAUSDORFF2000,2000,Journal of Applied Physiology,N,N,N,N,N,N,N
+REF_ISMAILFAWAZ2020,2020,Data Mining and Knowledge Discovery,N,N,N,N,N,N,N
+REF_LIPTON2018,2018,International Conference on Machine ,N,N,N,N,Y,N,N
+REF_NIE2023,2023,International Conference on Learning,N,N,N,N,N,N,N
+REF_SCHAFER2015,2015,Data Mining and Knowledge Discovery,N,N,N,N,N,N,N
+REF_SONG2012,2012,Journal of Machine Learning Research,N,N,N,N,N,N,N
+REF_VANHEES2014,2014,Journal of Applied Physiology,N,Y,N,Y,N,N,Y
+REF_ZIJLSTRA2003,2003,Gait \& Posture,N,N,N,N,N,N,N
+T1_01,2026,Scientific Data,N,N,N,N,N,N,N
+T1_04,2026,npj Parkinson's Disease,N,N,N,N,N,Y,N
+T1_05,2026,IEEE Access,Y,N,N,N,N,N,N
+REF_ALHARTHI2026,2026,Mathematics,Y,N,N,N,N,N,N
+T1_06,2026,Proceedings of the ACM on Interactiv,N,N,N,N,N,N,N
+T1_11,2026,IEEE Journal of Biomedical and Healt,N,N,N,N,N,N,Y
+T1_12,2025,Scientific Data,Y,N,N,N,N,N,N
+T1_13,2025,npj Digital Medicine,N,N,N,N,N,N,N
+T1_19,2026,IEEE Journal of Biomedical and Healt,N,N,N,N,N,N,Y
+T1_21,2026,IEEE Transactions on Biomedical Engi,N,N,N,N,N,N,N
+T1_23,2024,Scientific Reports,N,N,N,N,N,Y,N
+T1_24,2024,npj Parkinson's Disease,N,N,N,N,N,N,N
+T1_25,2024,npj Digital Medicine,N,N,N,N,N,N,N
+T1_29,2024,IEEE Transactions on Neural Systems ,N,N,N,N,N,N,N
+T1_31,2023,npj Parkinson's Disease,N,N,N,N,N,Y,N
+T1_38,2022,Frontiers in Aging Neuroscience,N,N,N,N,N,N,N
+T1_47,2019,npj Digital Medicine,N,N,N,N,N,Y,N
+REF_BLEUZE2022,2022,Frontiers in Human Neuroscience,N,N,Y,N,N,N,Y
+REF_SAERENS2002,2002,Neural Computation,N,N,N,N,N,N,N
+REF_PENNEC2006,2006,International Journal of Computer Vi,N,N,Y,N,N,N,N
+REF_BARACHANT2012,2012,IEEE Transactions on Biomedical Engi,N,N,Y,N,N,N,N
+REF_PLOTNIK2007,2007,Experimental Brain Research,N,N,N,N,N,N,N
+REF_HUANG2006,2006,Advances in Neural Information Proce,N,N,N,N,Y,N,N
+REF_MALAGO2018,2018,Information Geometry,N,N,Y,N,N,N,N
+REF_RICHMAN2000,2000,American Journal of Physiology-Heart,N,N,N,N,N,N,N
+REF_RODRIGUES2019,2019,IEEE Transactions on Biomedical Engi,N,N,Y,N,N,N,Y
+REF_TIBSHIRANI2019,2019,Advances in Neural Information Proce,N,N,N,N,Y,N,N
+REF_KIM2022,2022,International Conference on Learning,N,N,N,N,Y,N,N
+REF_COLLINS2024,2024,BMJ,N,N,N,Y,N,N,N
+REF_BOSSUYT2015,2015,BMJ,N,N,N,N,N,N,N
+REF_RIZZO2016,2016,Neurology,Y,N,N,N,N,N,N

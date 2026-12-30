@@ -1,0 +1,31 @@
+{
+  "source": "references.bib + OpenAlex API (2026-12-29)",
+  "total_refs_pre_v10": 46,
+  "new_2026_peer_reviewed_verified": 4,
+  "internal_citation_edges": 21,
+  "year_distribution": {
+    "1988": 1,
+    "2000": 3,
+    "2002": 1,
+    "2003": 1,
+    "2005": 1,
+    "2006": 2,
+    "2007": 1,
+    "2010": 1,
+    "2012": 2,
+    "2013": 1,
+    "2014": 1,
+    "2015": 2,
+    "2016": 1,
+    "2018": 2,
+    "2019": 4,
+    "2020": 1,
+    "2021": 1,
+    "2022": 3,
+    "2023": 2,
+    "2024": 5,
+    "2025": 2,
+    "2026": 8
+  },
+  "guardrail": "Citation counts and sparse inter-cluster links reflect distinct communities, NOT proof of scientific quality or novelty (Zupic & Cater 2015, Section 48)."
+}
