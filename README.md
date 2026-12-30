@@ -28,17 +28,18 @@ Wearable gait classifiers for Parkinson's disease (PD) frequently degrade outsid
 
 | Evaluation | Metric | Verified Value |
 |---|---|---|
-| **Track A ranking & calibration** (`N = 260`, 8 pathologies) | `GeoHarmonic` AUROC / ECE / Brier / Mimics | **`0.838 [0.756, 0.912]` (#1)** / **`0.028` (#1)** / `0.069` / `0.815` (`p_Holm >= 0.628` vs. top baselines) |
+| **Track A ranking & calibration** (`N = 260`, 8 pathologies) | `GeoHarmonic` AUROC / Nested CV / ECE / Mimics | **`0.838 [0.756, 0.912]` (#1)** / **`0.830`** / **`0.028` (#1)** / `0.815` (`p_Holm >= 0.628` vs. top baselines) |
 | **Track A thresholded mimic leader** | `SO(2)-Bures-OT` BalAcc / PD vs Mimics / PD vs RIL | **`0.786` (#1)** / **`0.816` (#1)** / **`0.778` (#1)** |
+| **Layer-1 `SO(3)` ablation** (NB08 Exp A, 1,356/1,356) | Cross-brand `XSens -> Technoconcept` (`N = 144`) | `Bures-OT` **`0.432 -> 0.756` (+32.4 pp)**; `MB-AIMNet` **`0.638 -> 0.773` (+13.5 pp)**; Track A `Bures-OT` vs unrot. jerk **`+0.091 [+0.024, +0.163]`** (within-site `gravity_only` edges 1D/LGBM) |
 | **Confounder shortcut audit** (10-bin Chaibub Neto) | Age (`n = 259`) / Speed (`n = 260`) permutation `p` | **`p <= 0.001`** (`obs 0.839` vs. `0.589`, `0.838` vs. `0.511`; 5 non-empty older PD deciles) |
-| **Track A `CGSW` retention** (`alpha = 0.15`, `72.7%` cov.) | Retained BalAcc / NPV / Acc vs. base | **`85.0%`** (`+6.6 pp` vs. pooled `78.4%`; `+12.2 pp` vs. per-fold `72.8%`) / **`98.6%`** / `81.5%` (`-3.1 pp`) |
+| **Track A `CGSW` retention** (`alpha = 0.15`, `72.7%` cov.) | Retained BalAcc / NPV / Base-model CGSW | **`85.0%`** (`+6.6 pp` vs. pooled `78.4%`; **`98.6%`** NPV); `Bures-OT` `81.7%` (`68.5%` cov.), `LGBM` `79.9%` (`76.9%` cov.) |
 | **Naive margin comparator** (matched coverage) | Naive vs. conformal (`alpha in [0.05, 0.25]`) | Naive margin leads Acc (`85.4–88.7%`), PPV, and 4/5 `alpha` BalAcc (`COUNTEREVIDENCE_REPORT.md`) |
 | **Cross-brand transfer** (`XSens -> Technoconcept`, `N = 144`) | `MB-AIMNet` zero-shot AUROC / Acc / Spec | `0.773` / `85.4%` / `93.6%` (`tau = 0.25`) |
-| **Frozen Mobilise-D** (`N = 105 / 96 / 97`) | `PatchTST-1D` raw / `MB-AIMNet` HRA PD-vs-HC / OOD | `0.619 / 0.617 / 0.692` / **`0.780` (`N = 30`)** / MS **`50.0%` (`p_Bonf = 0.015`)** |
+| **Frozen Mobilise-D** (`N = 105 / 96 / 97`) | `PatchTST-1D` raw / Paired HRA vs. ZS / OOD | `0.619 / 0.617 / 0.692` (5f `0.640` FL>10s); paired Lab `0.780` vs. `0.800` ZS (20-draw **`0.581 +/- 0.087`**); MS **`50.0%` (`p_Bonf = 0.015`)** |
 | **Frozen shift boundary** (Mobilise-D all 3 splits) | Saerens EM MLLS & frozen `GeoHarmonic` | MLLS clipped to `[0.97, 0.03]`; `0.0%` PD sens., OOD-only deferral |
 | **Track B insoles** (`gaitpdb -> gaitndd`, `N = 63`) | PD-vs-HC AUROC / Open-set OOD (`HD`) | **`0.812`** (`93.3%` Sens) / **`0.733`** (`HD 36.8%, p_Bonf = 0.028`); `PD vs HD+ALS` Spec `0.0%` |
-| **Track C smartwatches** (`PADS`, `N = 469`, no age leak) | `BiTask-SFA-SPD` Move-Only / +PDNMS (PD vs DD) | **`69.7%`** BalAcc (`0.761` AUROC) / **`74.5%`** BalAcc (`0.820` AUROC; HC **`0.940`**) |
-| **Live negative ablation** (NB08 Exp B, 5 matched seeds) | `w/o U-HSIC/Orth.` vs. full `SO3-SW-HNet` | Track A **`0.816` vs. `0.804`**; Mob-D Lab **`0.469` vs. `0.444`**; FL `>10 s` **`0.626` vs. `0.623`** (FL `<10 s` `0.558` vs. `0.578`) |
+| **Track C smartwatches** (`PADS`, `N = 469`, no age leak) | `BiTask-SFA-SPD` Move-Only / +PDNMS (PD vs DD) | **`69.7%`** BalAcc (`0.761` AUROC) / **`74.5%`** BalAcc (`0.820` AUROC; HC **`0.940`**; `alpha=0.25`: `5.8%` empty `{}`) |
+| **Completed NB08 ablations (`A–F`, L4 `5,512 s`)** | U-HSIC neg. / Procrustes / Nested CV / Brand `HR_V` | `no_uhsic_orth` **`0.816` vs. `0.804`** (`A->B` `0.667` vs. `0.645`); `theta*` `-3.73..+0.14 deg`; harmonized fp32 `0.779–0.824`; `HR_V` resolved by brand (`TC` PD `3.66` vs. HS `3.67`; `XS` PD `3.10` vs. HS `3.10`) |
 
 ---
 
@@ -116,7 +117,7 @@ The unit tests verify bout-local `SO(3)` co-rotation with rotated jerk, exact Bu
 
 ## Reproducing Key Analyses & Figures
 
-1. **Full pipeline notebooks (`notebooks/01_*.ipynb` through `08_*.ipynb`):** Execute sequentially on Google Colab L4/A100 or DGX pointing to your downloaded cohorts (Exp B checkpoints in Notebook 08 are already cached; remaining optional ablations are `A, C, D, E, F`).
+1. **Full pipeline notebooks (`notebooks/01_*.ipynb` through `08_*.ipynb`):** All eight notebooks (including all six Notebook 08 reviewer ablations `A–F` run on NVIDIA L4, `5,512.1 s`, zero errors) are executed and verified; re-run pointing to your downloaded cohorts as needed.
 2. **Portable CLI runner:**
    ```bash
    PYTHONPATH=src python scripts/run_v6_colab.py --stage all

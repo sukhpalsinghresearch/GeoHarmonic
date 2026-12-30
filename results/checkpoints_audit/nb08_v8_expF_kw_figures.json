@@ -1,0 +1,2807 @@
+{
+  "kruskal_wallis": {
+    "hr_v": {
+      "H": 54.096548147404405,
+      "p": 2.250706457873377e-09,
+      "pd_vs_other_mw_raw": {
+        "ACL": 1.343803483380741e-05,
+        "CIPN": 0.7412841374589847,
+        "CVA": 8.158210150951086e-05,
+        "HOA": 2.719115971350236e-06,
+        "HS": 0.163936436008421,
+        "KOA": 2.5944913023376312e-05,
+        "RIL": 0.0012822272839629677
+      },
+      "pd_vs_other_mw_holm": {
+        "ACL": 8.062820900284446e-05,
+        "CIPN": 0.7412841374589847,
+        "CVA": 0.00032632840603804344,
+        "HOA": 1.903381179945165e-05,
+        "HS": 0.327872872016842,
+        "KOA": 0.00012972456511688157,
+        "RIL": 0.003846681851888903
+      }
+    },
+    "stance_si": {
+      "H": 57.605654874434094,
+      "p": 4.5298551621369407e-10,
+      "pd_vs_other_mw_raw": {
+        "ACL": 0.27846665318506303,
+        "CIPN": 0.08919149870100782,
+        "CVA": 0.0010303400468027908,
+        "HOA": 0.3192845395254462,
+        "HS": 0.00408285656680405,
+        "KOA": 0.19055262215852264,
+        "RIL": 0.8070820590496172
+      },
+      "pd_vs_other_mw_holm": {
+        "ACL": 0.8353999595551891,
+        "CIPN": 0.4459574935050391,
+        "CVA": 0.007212380327619536,
+        "HOA": 0.8353999595551891,
+        "HS": 0.0244971394008243,
+        "KOA": 0.7622104886340906,
+        "RIL": 0.8353999595551891
+      }
+    },
+    "imu_step_si": {
+      "H": 5.178543424214354,
+      "p": 0.6381848876692804,
+      "pd_vs_other_mw_raw": {
+        "ACL": 0.5817923684767664,
+        "CIPN": 0.4410877491868286,
+        "CVA": 0.3945739034276624,
+        "HOA": 0.9424675874144188,
+        "HS": 0.5333988018400198,
+        "KOA": 0.5847544422127329,
+        "RIL": 0.645523587778821
+      },
+      "pd_vs_other_mw_holm": {
+        "ACL": 1.0,
+        "CIPN": 1.0,
+        "CVA": 1.0,
+        "HOA": 1.0,
+        "HS": 1.0,
+        "KOA": 1.0,
+        "RIL": 1.0
+      }
+    },
+    "speed": {
+      "H": 109.79281891462543,
+      "p": 1.0137665397168075e-20,
+      "pd_vs_other_mw_raw": {
+        "ACL": 0.04468155234151479,
+        "CIPN": 0.9123688511868905,
+        "CVA": 0.0028031496740331947,
+        "HOA": 0.4106648880447967,
+        "HS": 2.904419290834977e-06,
+        "KOA": 0.19055262215852264,
+        "RIL": 0.09167239779420341
+      },
+      "pd_vs_other_mw_holm": {
+        "ACL": 0.22340776170757393,
+        "CIPN": 0.9123688511868905,
+        "CVA": 0.016818898044199167,
+        "HOA": 0.8213297760895935,
+        "HS": 2.033093503584484e-05,
+        "KOA": 0.5716578664755679,
+        "RIL": 0.36668959117681366
+      }
+    }
+  },
+  "hr_v_by_brand_and_age": {
+    "brand_Technoconcept": {
+      "CIPN": {
+        "n": 18,
+        "mean": 3.7858764268163654,
+        "sd": 1.2493063346773314
+      },
+      "CVA": {
+        "n": 49,
+        "mean": 2.393294686678893,
+        "sd": 1.6122095454251135
+      },
+      "HS": {
+        "n": 19,
+        "mean": 3.6739597634870993,
+        "sd": 1.8352937939582086
+      },
+      "PD": {
+        "n": 22,
+        "mean": 3.6569069668627936,
+        "sd": 0.7236710161174208
+      },
+      "RIL": {
+        "n": 44,
+        "mean": 2.933963793646335,
+        "sd": 1.3411842939375607
+      }
+    },
+    "brand_XSens": {
+      "ACL": {
+        "n": 11,
+        "mean": 2.0112214673749405,
+        "sd": 0.6728479539512736
+      },
+      "CIPN": {
+        "n": 1,
+        "mean": 3.686791661313684,
+        "sd": 0.0
+      },
+      "HOA": {
+        "n": 15,
+        "mean": 1.980877150462168,
+        "sd": 0.7306050837596533
+      },
+      "HS": {
+        "n": 54,
+        "mean": 3.0954929192814262,
+        "sd": 1.0530382811243209
+      },
+      "KOA": {
+        "n": 18,
+        "mean": 2.476829518312965,
+        "sd": 0.7921091946919503
+      },
+      "PD": {
+        "n": 2,
+        "mean": 3.104293459771224,
+        "sd": 0.2296713626367114
+      },
+      "RIL": {
+        "n": 7,
+        "mean": 2.3630176177969275,
+        "sd": 0.8282605947162827
+      }
+    },
+    "age_ge_55": {
+      "ACL": {
+        "n": 1,
+        "mean": 2.4962466200913314,
+        "sd": 0.0
+      },
+      "CIPN": {
+        "n": 15,
+        "mean": 3.6515497848752667,
+        "sd": 1.1655506752408626
+      },
+      "CVA": {
+        "n": 33,
+        "mean": 2.51064872120663,
+        "sd": 1.7475675235154802
+      },
+      "HOA": {
+        "n": 14,
+        "mean": 2.0349098883160277,
+        "sd": 0.7264174641146404
+      },
+      "HS": {
+        "n": 17,
+        "mean": 3.2842390652843023,
+        "sd": 1.0235480662832737
+      },
+      "KOA": {
+        "n": 15,
+        "mean": 2.5018100850080085,
+        "sd": 0.8637602760677823
+      },
+      "PD": {
+        "n": 24,
+        "mean": 3.6108558412718303,
+        "sd": 0.710490029736233
+      },
+      "RIL": {
+        "n": 35,
+        "mean": 3.0908481156736545,
+        "sd": 1.3356216347304437
+      }
+    }
+  },
+  "subject_table_records": [
+    {
+      "subject_id": "ACL_1",
+      "pkey": "ACL",
+      "sensor": "XSens",
+      "age": 46.0,
+      "hr_v": 1.839468992861505,
+      "stance_si": 27.38581105447956,
+      "imu_step_si": 4.647394860210893,
+      "speed": 0.8834384679794312
+    },
+    {
+      "subject_id": "ACL_10",
+      "pkey": "ACL",
+      "sensor": "XSens",
+      "age": 28.0,
+      "hr_v": 2.6721570544502975,
+      "stance_si": 2.359592256170112,
+      "imu_step_si": 1.7526908663215521,
+      "speed": 1.3462111949920654
+    },
+    {
+      "subject_id": "ACL_11",
+      "pkey": "ACL",
+      "sensor": "XSens",
+      "age": 43.0,
+      "hr_v": 1.4169028708754092,
+      "stance_si": 8.257991607358147,
+      "imu_step_si": 5.319282812053531,
+      "speed": 1.1485164165496826
+    },
+    {
+      "subject_id": "ACL_2",
+      "pkey": "ACL",
+      "sensor": "XSens",
+      "age": 64.0,
+      "hr_v": 2.4962466200913314,
+      "stance_si": 27.087523839271803,
+      "imu_step_si": 6.981091067153035,
+      "speed": 0.9557740688323975
+    },
+    {
+      "subject_id": "ACL_3",
+      "pkey": "ACL",
+      "sensor": "XSens",
+      "age": 35.0,
+      "hr_v": 3.186382265165906,
+      "stance_si": 3.9984581703275146,
+      "imu_step_si": 1.712265749630155,
+      "speed": 1.1925050020217896
+    },
+    {
+      "subject_id": "ACL_4",
+      "pkey": "ACL",
+      "sensor": "XSens",
+      "age": 27.0,
+      "hr_v": 1.665082890396505,
+      "stance_si": 9.751637241855393,
+      "imu_step_si": 10.497995878450936,
+      "speed": 1.1880995035171509
+    },
+    {
+      "subject_id": "ACL_5",
+      "pkey": "ACL",
+      "sensor": "XSens",
+      "age": 22.0,
+      "hr_v": 2.5740820898496453,
+      "stance_si": 2.790915349784718,
+      "imu_step_si": 1.641709076261355,
+      "speed": 1.1210381984710693
+    },
+    {
+      "subject_id": "ACL_6",
+      "pkey": "ACL",
+      "sensor": "XSens",
+      "age": 40.0,
+      "hr_v": 2.044479985214959,
+      "stance_si": 17.39996313982,
+      "imu_step_si": 4.633814892624805,
+      "speed": 0.7863410711288452
+    },
+    {
+      "subject_id": "ACL_7",
+      "pkey": "ACL",
+      "sensor": "XSens",
+      "age": 40.0,
+      "hr_v": 0.9656950489555957,
+      "stance_si": 2.620312797839174,
+      "imu_step_si": 9.86262040641763,
+      "speed": 1.5140525102615356
+    },
+    {
+      "subject_id": "ACL_8",
+      "pkey": "ACL",
+      "sensor": "XSens",
+      "age": 34.0,
+      "hr_v": 2.000361281472106,
+      "stance_si": 3.409325872978827,
+      "imu_step_si": 9.898586488463472,
+      "speed": 1.7333768606185913
+    },
+    {
+      "subject_id": "ACL_9",
+      "pkey": "ACL",
+      "sensor": "XSens",
+      "age": 25.0,
+      "hr_v": 1.2625770417910878,
+      "stance_si": 18.08376429707332,
+      "imu_step_si": 6.269101258921504,
+      "speed": 0.9445471167564392
+    },
+    {
+      "subject_id": "CIPN_1",
+      "pkey": "CIPN",
+      "sensor": "Technoconcept",
+      "age": 70.0,
+      "hr_v": 2.7858422696703657,
+      "stance_si": 7.253246336963285,
+      "imu_step_si": 5.9143449016064364,
+      "speed": 0.6980072259902954
+    },
+    {
+      "subject_id": "CIPN_10",
+      "pkey": "CIPN",
+      "sensor": "Technoconcept",
+      "age": 52.0,
+      "hr_v": 5.0180583410349575,
+      "stance_si": 1.8827674823704459,
+      "imu_step_si": 2.2922466311834095,
+      "speed": 1.0861767530441284
+    },
+    {
+      "subject_id": "CIPN_11",
+      "pkey": "CIPN",
+      "sensor": "Technoconcept",
+      "age": 48.0,
+      "hr_v": 3.182182729839389,
+      "stance_si": 2.472959826264371,
+      "imu_step_si": 5.458838253354444,
+      "speed": 1.0418933629989624
+    },
+    {
+      "subject_id": "CIPN_12",
+      "pkey": "CIPN",
+      "sensor": "Technoconcept",
+      "age": 63.0,
+      "hr_v": 3.089586114225038,
+      "stance_si": 1.6404999135229819,
+      "imu_step_si": 3.486277848928208,
+      "speed": 0.9003370404243469
+    },
+    {
+      "subject_id": "CIPN_13",
+      "pkey": "CIPN",
+      "sensor": "Technoconcept",
+      "age": 56.0,
+      "hr_v": 5.467918693256477,
+      "stance_si": 2.5025088778050653,
+      "imu_step_si": 6.2175652862567645,
+      "speed": 0.7551532983779907
+    },
+    {
+      "subject_id": "CIPN_14",
+      "pkey": "CIPN",
+      "sensor": "Technoconcept",
+      "age": 61.0,
+      "hr_v": 4.640322320464722,
+      "stance_si": 2.319415947745985,
+      "imu_step_si": 5.501748742175103,
+      "speed": 1.068104863166809
+    },
+    {
+      "subject_id": "CIPN_15",
+      "pkey": "CIPN",
+      "sensor": "Technoconcept",
+      "age": 60.0,
+      "hr_v": 1.438515055325198,
+      "stance_si": 3.661999068595114,
+      "imu_step_si": 9.045595245608487,
+      "speed": 1.2626829147338867
+    },
+    {
+      "subject_id": "CIPN_16",
+      "pkey": "CIPN",
+      "sensor": "Technoconcept",
+      "age": 66.0,
+      "hr_v": 3.646509293159364,
+      "stance_si": 6.5536631133786445,
+      "imu_step_si": 10.783941429249575,
+      "speed": 0.8500610589981079
+    },
+    {
+      "subject_id": "CIPN_17",
+      "pkey": "CIPN",
+      "sensor": "Technoconcept",
+      "age": 75.0,
+      "hr_v": 3.272613425292005,
+      "stance_si": 6.343093600878752,
+      "imu_step_si": 2.9081420705931103,
+      "speed": 0.44143420457839966
+    },
+    {
+      "subject_id": "CIPN_18",
+      "pkey": "CIPN",
+      "sensor": "Technoconcept",
+      "age": 63.0,
+      "hr_v": 4.6215741228413965,
+      "stance_si": 2.2964598741558913,
+      "imu_step_si": 4.7993507420898665,
+      "speed": 0.8437574505805969
+    },
+    {
+      "subject_id": "CIPN_19",
+      "pkey": "CIPN",
+      "sensor": "Technoconcept",
+      "age": 80.0,
+      "hr_v": 2.6911336435112103,
+      "stance_si": 4.030915346297198,
+      "imu_step_si": 9.722771390627937,
+      "speed": 1.040470838546753
+    },
+    {
+      "subject_id": "CIPN_2",
+      "pkey": "CIPN",
+      "sensor": "Technoconcept",
+      "age": 65.0,
+      "hr_v": 5.2280770949630675,
+      "stance_si": 2.5985387514871023,
+      "imu_step_si": 12.802821589648147,
+      "speed": 1.1963589191436768
+    },
+    {
+      "subject_id": "CIPN_3",
+      "pkey": "CIPN",
+      "sensor": "XSens",
+      "age": 76.0,
+      "hr_v": 3.686791661313684,
+      "stance_si": 6.636884085879322,
+      "imu_step_si": 2.7721544525235062,
+      "speed": 0.6226472854614258
+    },
+    {
+      "subject_id": "CIPN_4",
+      "pkey": "CIPN",
+      "sensor": "Technoconcept",
+      "age": 53.0,
+      "hr_v": 5.936482005853942,
+      "stance_si": 3.165612893641319,
+      "imu_step_si": 4.738971120746472,
+      "speed": 1.230230689048767
+    },
+    {
+      "subject_id": "CIPN_5",
+      "pkey": "CIPN",
+      "sensor": "Technoconcept",
+      "age": 67.0,
+      "hr_v": 2.271912628024322,
+      "stance_si": 8.74641257399038,
+      "imu_step_si": 7.042379732259486,
+      "speed": 0.5890201330184937
+    },
+    {
+      "subject_id": "CIPN_6",
+      "pkey": "CIPN",
+      "sensor": "Technoconcept",
+      "age": 58.0,
+      "hr_v": 4.5058092171646695,
+      "stance_si": 3.8757164469527923,
+      "imu_step_si": 2.5942918076282075,
+      "speed": 1.0075043439865112
+    },
+    {
+      "subject_id": "CIPN_7",
+      "pkey": "CIPN",
+      "sensor": "Technoconcept",
+      "age": 68.0,
+      "hr_v": 2.80639153617158,
+      "stance_si": 4.123933685537887,
+      "imu_step_si": 7.4993795729700725,
+      "speed": 1.2153470516204834
+    },
+    {
+      "subject_id": "CIPN_8",
+      "pkey": "CIPN",
+      "sensor": "Technoconcept",
+      "age": 81.0,
+      "hr_v": 4.620249697745903,
+      "stance_si": 3.079197185235839,
+      "imu_step_si": 1.8947225876153955,
+      "speed": 0.7123781442642212
+    },
+    {
+      "subject_id": "CIPN_9",
+      "pkey": "CIPN",
+      "sensor": "Technoconcept",
+      "age": 42.0,
+      "hr_v": 2.922597494150984,
+      "stance_si": 2.821860233559469,
+      "imu_step_si": 5.7492924035413004,
+      "speed": 0.9899699687957764
+    },
+    {
+      "subject_id": "CVA_1",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 59.0,
+      "hr_v": 1.2416814579350794,
+      "stance_si": 42.17541024415639,
+      "imu_step_si": 7.604601445574846,
+      "speed": 0.8299441337585449
+    },
+    {
+      "subject_id": "CVA_10",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 51.0,
+      "hr_v": 1.4036202508298592,
+      "stance_si": 37.06082941212719,
+      "imu_step_si": 30.69629854364254,
+      "speed": 0.5532149076461792
+    },
+    {
+      "subject_id": "CVA_11",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 59.0,
+      "hr_v": 1.4064151140236427,
+      "stance_si": 16.75802081540194,
+      "imu_step_si": 1.0712198380215336,
+      "speed": 0.45951518416404724
+    },
+    {
+      "subject_id": "CVA_12",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 67.0,
+      "hr_v": 1.2488577765683613,
+      "stance_si": 14.048228953713105,
+      "imu_step_si": 22.428109393133205,
+      "speed": 0.5848421454429626
+    },
+    {
+      "subject_id": "CVA_13",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 68.0,
+      "hr_v": 1.5990054785477392,
+      "stance_si": 11.91662568606871,
+      "imu_step_si": 5.273752012877699,
+      "speed": 0.93507981300354
+    },
+    {
+      "subject_id": "CVA_14",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 51.0,
+      "hr_v": 1.0295084539291839,
+      "stance_si": 46.92018753092644,
+      "imu_step_si": 13.316379700885621,
+      "speed": 0.4121492803096771
+    },
+    {
+      "subject_id": "CVA_15",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 44.0,
+      "hr_v": 1.9610391617984273,
+      "stance_si": 5.512246118107377,
+      "imu_step_si": 11.267095736100972,
+      "speed": 1.332621693611145
+    },
+    {
+      "subject_id": "CVA_16",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 54.0,
+      "hr_v": 5.552189239147655,
+      "stance_si": 2.590039937813472,
+      "imu_step_si": 5.769535746246673,
+      "speed": 1.2354680299758911
+    },
+    {
+      "subject_id": "CVA_17",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 58.0,
+      "hr_v": 0.8845328655181414,
+      "stance_si": 51.73471232871609,
+      "imu_step_si": 9.67815210903166,
+      "speed": 0.49766063690185547
+    },
+    {
+      "subject_id": "CVA_18",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 63.0,
+      "hr_v": 1.6141275018905743,
+      "stance_si": 5.749019291315316,
+      "imu_step_si": 13.943740170439941,
+      "speed": 0.4988322854042053
+    },
+    {
+      "subject_id": "CVA_19",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 55.0,
+      "hr_v": 1.6508954534681364,
+      "stance_si": 5.058488029570864,
+      "imu_step_si": 9.408085749738119,
+      "speed": 0.750298261642456
+    },
+    {
+      "subject_id": "CVA_2",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 65.0,
+      "hr_v": 2.1338937360027512,
+      "stance_si": 19.49250597894337,
+      "imu_step_si": 21.096867759887104,
+      "speed": 0.7580775022506714
+    },
+    {
+      "subject_id": "CVA_20",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 68.0,
+      "hr_v": 0.8789196091040681,
+      "stance_si": 52.01633781717315,
+      "imu_step_si": 3.6191016136503302,
+      "speed": 0.2196480631828308
+    },
+    {
+      "subject_id": "CVA_21",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 62.0,
+      "hr_v": 2.522823386611549,
+      "stance_si": 8.184174808931061,
+      "imu_step_si": 4.486573326495016,
+      "speed": 0.6910099983215332
+    },
+    {
+      "subject_id": "CVA_22",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 52.0,
+      "hr_v": 1.1133517776321704,
+      "stance_si": 67.9440385900038,
+      "imu_step_si": 31.650041849608385,
+      "speed": 0.2590283155441284
+    },
+    {
+      "subject_id": "CVA_23",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 59.0,
+      "hr_v": 1.019322396783938,
+      "stance_si": 15.89875733842915,
+      "imu_step_si": 16.21099297218586,
+      "speed": 1.0325584411621094
+    },
+    {
+      "subject_id": "CVA_24",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 51.0,
+      "hr_v": 1.6168899090969413,
+      "stance_si": 8.547676330467636,
+      "imu_step_si": 8.74853229692661,
+      "speed": 0.7666004300117493
+    },
+    {
+      "subject_id": "CVA_25",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 68.0,
+      "hr_v": 1.351695893702657,
+      "stance_si": 42.88574959440987,
+      "imu_step_si": 15.795562769849592,
+      "speed": 0.6592130661010742
+    },
+    {
+      "subject_id": "CVA_26",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 53.0,
+      "hr_v": 3.2238636441653328,
+      "stance_si": 14.405883902155143,
+      "imu_step_si": 6.774702803927044,
+      "speed": 1.0252575874328613
+    },
+    {
+      "subject_id": "CVA_27",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 42.5,
+      "hr_v": 2.6758198203077344,
+      "stance_si": 6.019677106896589,
+      "imu_step_si": 3.524503828599909,
+      "speed": 0.5916481614112854
+    },
+    {
+      "subject_id": "CVA_28",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 67.0,
+      "hr_v": 0.7044348394302978,
+      "stance_si": 40.34825342655682,
+      "imu_step_si": 22.902528265326364,
+      "speed": 0.535993754863739
+    },
+    {
+      "subject_id": "CVA_29",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 58.0,
+      "hr_v": 2.7344326635633402,
+      "stance_si": 7.049279454396161,
+      "imu_step_si": 5.523894790783609,
+      "speed": 0.9987457394599915
+    },
+    {
+      "subject_id": "CVA_3",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 67.0,
+      "hr_v": 5.608459846531146,
+      "stance_si": 2.9018897625684956,
+      "imu_step_si": 10.828966417048559,
+      "speed": 1.0352997779846191
+    },
+    {
+      "subject_id": "CVA_30",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 60.0,
+      "hr_v": 2.9707217813643942,
+      "stance_si": 1.2358560614069543,
+      "imu_step_si": 7.551198098609805,
+      "speed": 0.950896680355072
+    },
+    {
+      "subject_id": "CVA_31",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 65.0,
+      "hr_v": 4.1059397898411145,
+      "stance_si": 1.339841159728387,
+      "imu_step_si": 1.9427737067677047,
+      "speed": 0.9148241877555847
+    },
+    {
+      "subject_id": "CVA_32",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 63.0,
+      "hr_v": 1.8240948178316878,
+      "stance_si": 4.05470222910682,
+      "imu_step_si": 8.345687520282272,
+      "speed": 0.5353370308876038
+    },
+    {
+      "subject_id": "CVA_33",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 71.0,
+      "hr_v": 0.7882382357839388,
+      "stance_si": 60.45165136594995,
+      "imu_step_si": 22.338308457683212,
+      "speed": 0.25650593638420105
+    },
+    {
+      "subject_id": "CVA_34",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 63.0,
+      "hr_v": 2.583881214476376,
+      "stance_si": 7.773617335150512,
+      "imu_step_si": 8.107144337537324,
+      "speed": 0.8743462562561035
+    },
+    {
+      "subject_id": "CVA_35",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 68.0,
+      "hr_v": 5.165593844466606,
+      "stance_si": 3.9707230804633733,
+      "imu_step_si": 0.4868904234225028,
+      "speed": 0.8317278623580933
+    },
+    {
+      "subject_id": "CVA_36",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 49.0,
+      "hr_v": 3.1020409499753105,
+      "stance_si": 4.975526050199129,
+      "imu_step_si": 11.486038580785177,
+      "speed": 0.9134774208068848
+    },
+    {
+      "subject_id": "CVA_37",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 61.0,
+      "hr_v": 1.1613205501072155,
+      "stance_si": 54.74954633797126,
+      "imu_step_si": 3.624095917669056,
+      "speed": 0.39453694224357605
+    },
+    {
+      "subject_id": "CVA_38",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 49.0,
+      "hr_v": 4.17195569871293,
+      "stance_si": 1.6860614656790271,
+      "imu_step_si": 3.0898120895209633,
+      "speed": 0.8377352952957153
+    },
+    {
+      "subject_id": "CVA_39",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 57.0,
+      "hr_v": 1.6727660524266894,
+      "stance_si": 3.086430563467059,
+      "imu_step_si": 8.113463471584483,
+      "speed": 0.8224228024482727
+    },
+    {
+      "subject_id": "CVA_4",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 53.0,
+      "hr_v": 2.4105963342970105,
+      "stance_si": 33.32502616137955,
+      "imu_step_si": 2.1951475685307766,
+      "speed": 0.7510296702384949
+    },
+    {
+      "subject_id": "CVA_40",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 41.0,
+      "hr_v": 1.5069081599547676,
+      "stance_si": 35.62231417682954,
+      "imu_step_si": 6.386392811287774,
+      "speed": 0.6465837955474854
+    },
+    {
+      "subject_id": "CVA_41",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 64.0,
+      "hr_v": 5.791837576800609,
+      "stance_si": 32.77505692730484,
+      "imu_step_si": 4.557937713978368,
+      "speed": 0.8297974467277527
+    },
+    {
+      "subject_id": "CVA_42",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 43.0,
+      "hr_v": 0.9951404714506416,
+      "stance_si": 47.032985968197025,
+      "imu_step_si": 5.345501955663086,
+      "speed": 0.6879124641418457
+    },
+    {
+      "subject_id": "CVA_43",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 56.0,
+      "hr_v": 1.116657757385835,
+      "stance_si": 11.076737184799427,
+      "imu_step_si": 6.5554242460147805,
+      "speed": 0.6746162176132202
+    },
+    {
+      "subject_id": "CVA_44",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 43.0,
+      "hr_v": 1.100638885030718,
+      "stance_si": 60.62994239783731,
+      "imu_step_si": 2.886217964383639,
+      "speed": 0.20000000298023224
+    },
+    {
+      "subject_id": "CVA_45",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 83.0,
+      "hr_v": 6.451139674481169,
+      "stance_si": 4.831229736732255,
+      "imu_step_si": 3.2481223435472475,
+      "speed": 1.144892930984497
+    },
+    {
+      "subject_id": "CVA_46",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 59.0,
+      "hr_v": 1.083390436244089,
+      "stance_si": 24.705375126348933,
+      "imu_step_si": 3.1496062992076412,
+      "speed": 0.591026782989502
+    },
+    {
+      "subject_id": "CVA_47",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 70.0,
+      "hr_v": 2.7594419300863846,
+      "stance_si": 4.919184898867754,
+      "imu_step_si": 2.512133515339414,
+      "speed": 0.7550809383392334
+    },
+    {
+      "subject_id": "CVA_48",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 57.0,
+      "hr_v": 5.06376824726293,
+      "stance_si": 1.7001698074896499,
+      "imu_step_si": 6.7765980469261375,
+      "speed": 0.94199138879776
+    },
+    {
+      "subject_id": "CVA_49",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 50.0,
+      "hr_v": 1.2907661101735939,
+      "stance_si": 11.115939777120019,
+      "imu_step_si": 33.44560133946509,
+      "speed": 0.7967429161071777
+    },
+    {
+      "subject_id": "CVA_5",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 83.0,
+      "hr_v": 4.799171414091704,
+      "stance_si": 51.86743300912916,
+      "imu_step_si": 6.41808504167234,
+      "speed": 0.32382649183273315
+    },
+    {
+      "subject_id": "CVA_6",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 61.0,
+      "hr_v": 2.348756540923359,
+      "stance_si": 5.798475631540022,
+      "imu_step_si": 7.296988060881783,
+      "speed": 0.45517873764038086
+    },
+    {
+      "subject_id": "CVA_7",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 55.0,
+      "hr_v": 1.054831789179871,
+      "stance_si": 18.600433002679353,
+      "imu_step_si": 6.578947368414563,
+      "speed": 0.6718569397926331
+    },
+    {
+      "subject_id": "CVA_8",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 72.0,
+      "hr_v": 5.510358127383412,
+      "stance_si": 3.3455193916390282,
+      "imu_step_si": 2.7888016990119215,
+      "speed": 0.8998076915740967
+    },
+    {
+      "subject_id": "CVA_9",
+      "pkey": "CVA",
+      "sensor": "Technoconcept",
+      "age": 52.0,
+      "hr_v": 1.2657029809446625,
+      "stance_si": 22.814504366161252,
+      "imu_step_si": 1.1995637949820785,
+      "speed": 0.651746392250061
+    },
+    {
+      "subject_id": "HOA_1",
+      "pkey": "HOA",
+      "sensor": "XSens",
+      "age": 70.0,
+      "hr_v": 1.286344571743726,
+      "stance_si": 20.05285013207641,
+      "imu_step_si": 14.35406698563221,
+      "speed": 0.8276643753051758
+    },
+    {
+      "subject_id": "HOA_10",
+      "pkey": "HOA",
+      "sensor": "XSens",
+      "age": 68.0,
+      "hr_v": 1.4581319895714007,
+      "stance_si": 3.373641710346291,
+      "imu_step_si": 2.9239766081820235,
+      "speed": 0.9023704528808594
+    },
+    {
+      "subject_id": "HOA_11",
+      "pkey": "HOA",
+      "sensor": "XSens",
+      "age": 72.0,
+      "hr_v": 0.993158390704702,
+      "stance_si": 5.306484384260835,
+      "imu_step_si": 0.0,
+      "speed": 0.7059571743011475
+    },
+    {
+      "subject_id": "HOA_12",
+      "pkey": "HOA",
+      "sensor": "XSens",
+      "age": 61.0,
+      "hr_v": 1.2517446654454027,
+      "stance_si": 2.7227268332810866,
+      "imu_step_si": 6.32878038639726,
+      "speed": 1.5477195978164673
+    },
+    {
+      "subject_id": "HOA_13",
+      "pkey": "HOA",
+      "sensor": "XSens",
+      "age": 65.0,
+      "hr_v": 2.2519998656077913,
+      "stance_si": 13.578113049311767,
+      "imu_step_si": 7.258693784920757,
+      "speed": 0.8051104545593262
+    },
+    {
+      "subject_id": "HOA_14",
+      "pkey": "HOA",
+      "sensor": "XSens",
+      "age": 86.0,
+      "hr_v": 2.135663503816083,
+      "stance_si": 10.490785620678055,
+      "imu_step_si": 6.740151583338597,
+      "speed": 0.49138325452804565
+    },
+    {
+      "subject_id": "HOA_15",
+      "pkey": "HOA",
+      "sensor": "XSens",
+      "age": 83.0,
+      "hr_v": 2.1759526494940813,
+      "stance_si": 3.5355808729207014,
+      "imu_step_si": 7.309338659936145,
+      "speed": 0.7557928562164307
+    },
+    {
+      "subject_id": "HOA_2",
+      "pkey": "HOA",
+      "sensor": "XSens",
+      "age": 36.0,
+      "hr_v": 1.2244188205081366,
+      "stance_si": 14.762027653964612,
+      "imu_step_si": 8.453384071745758,
+      "speed": 1.154210090637207
+    },
+    {
+      "subject_id": "HOA_3",
+      "pkey": "HOA",
+      "sensor": "XSens",
+      "age": 65.0,
+      "hr_v": 2.805689599457125,
+      "stance_si": 5.525998383656831,
+      "imu_step_si": 6.331256849994882,
+      "speed": 0.7578768134117126
+    },
+    {
+      "subject_id": "HOA_4",
+      "pkey": "HOA",
+      "sensor": "XSens",
+      "age": 79.0,
+      "hr_v": 2.9376218091253374,
+      "stance_si": 2.637028594853957,
+      "imu_step_si": 3.363324029615251,
+      "speed": 0.9279693365097046
+    },
+    {
+      "subject_id": "HOA_5",
+      "pkey": "HOA",
+      "sensor": "XSens",
+      "age": 68.0,
+      "hr_v": 2.0816834575509757,
+      "stance_si": 10.457104245460759,
+      "imu_step_si": 4.530877883366049,
+      "speed": 0.9270657300949097
+    },
+    {
+      "subject_id": "HOA_6",
+      "pkey": "HOA",
+      "sensor": "XSens",
+      "age": 76.0,
+      "hr_v": 2.5417064844584525,
+      "stance_si": 3.586065075848921,
+      "imu_step_si": 5.457158728595897,
+      "speed": 1.1054199934005737
+    },
+    {
+      "subject_id": "HOA_7",
+      "pkey": "HOA",
+      "sensor": "XSens",
+      "age": 89.0,
+      "hr_v": 1.2300366752976648,
+      "stance_si": 6.293558455046719,
+      "imu_step_si": 1.7933301813652434,
+      "speed": 0.20000000298023224
+    },
+    {
+      "subject_id": "HOA_8",
+      "pkey": "HOA",
+      "sensor": "XSens",
+      "age": 55.0,
+      "hr_v": 1.9381255068013692,
+      "stance_si": 3.634900915988384,
+      "imu_step_si": 10.090522973940725,
+      "speed": 0.8135850429534912
+    },
+    {
+      "subject_id": "HOA_9",
+      "pkey": "HOA",
+      "sensor": "XSens",
+      "age": 73.0,
+      "hr_v": 3.4008792673502724,
+      "stance_si": 8.420554562997863,
+      "imu_step_si": 8.963695561608263,
+      "speed": 0.8078109622001648
+    },
+    {
+      "subject_id": "HS_1",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 18.0,
+      "hr_v": 2.7475678995258748,
+      "stance_si": 3.3106456177957484,
+      "imu_step_si": 19.102272306954767,
+      "speed": 1.5700327157974243
+    },
+    {
+      "subject_id": "HS_10",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 39.0,
+      "hr_v": 4.595217790861182,
+      "stance_si": 1.9682606124762763,
+      "imu_step_si": 9.868023866744938,
+      "speed": 1.5951411724090576
+    },
+    {
+      "subject_id": "HS_11",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 18.0,
+      "hr_v": 1.470525055193691,
+      "stance_si": 2.6947129222709467,
+      "imu_step_si": 13.126339045115254,
+      "speed": 1.587871789932251
+    },
+    {
+      "subject_id": "HS_12",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 18.0,
+      "hr_v": 3.2550535020287605,
+      "stance_si": 2.3700070245824856,
+      "imu_step_si": 4.150320846749701,
+      "speed": 1.3741328716278076
+    },
+    {
+      "subject_id": "HS_13",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 18.0,
+      "hr_v": 2.916484959626131,
+      "stance_si": 3.9306974129719636,
+      "imu_step_si": 21.884471775664952,
+      "speed": 1.2363322973251343
+    },
+    {
+      "subject_id": "HS_14",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 38.0,
+      "hr_v": 6.0469346953041185,
+      "stance_si": 1.8983325485027065,
+      "imu_step_si": 10.029476803975918,
+      "speed": 1.3726027011871338
+    },
+    {
+      "subject_id": "HS_15",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 18.0,
+      "hr_v": 3.403094881961491,
+      "stance_si": 3.5268948850198383,
+      "imu_step_si": 8.200829971948629,
+      "speed": 1.4463715553283691
+    },
+    {
+      "subject_id": "HS_16",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 35.0,
+      "hr_v": 3.7557034953195,
+      "stance_si": 3.2335458633491654,
+      "imu_step_si": 1.9410506242667265,
+      "speed": 1.268527865409851
+    },
+    {
+      "subject_id": "HS_17",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 25.0,
+      "hr_v": 2.482403496550144,
+      "stance_si": 4.662163488089133,
+      "imu_step_si": 8.682811706899077,
+      "speed": 1.2967240810394287
+    },
+    {
+      "subject_id": "HS_18",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 34.0,
+      "hr_v": 3.982212176388697,
+      "stance_si": 2.763524852103732,
+      "imu_step_si": 2.123250668431163,
+      "speed": 1.0963596105575562
+    },
+    {
+      "subject_id": "HS_19",
+      "pkey": "HS",
+      "sensor": "Technoconcept",
+      "age": 61.0,
+      "hr_v": 2.292828054300597,
+      "stance_si": 2.121350201045815,
+      "imu_step_si": 11.547151418694828,
+      "speed": 0.9770251512527466
+    },
+    {
+      "subject_id": "HS_2",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 82.0,
+      "hr_v": 3.13857247058827,
+      "stance_si": 4.411672513859185,
+      "imu_step_si": 3.788081975154139,
+      "speed": 0.8261995315551758
+    },
+    {
+      "subject_id": "HS_20",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 87.0,
+      "hr_v": 2.0829561478730656,
+      "stance_si": 1.4824815181256725,
+      "imu_step_si": 0.6820298345712903,
+      "speed": 0.5231354236602783
+    },
+    {
+      "subject_id": "HS_21",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 19.0,
+      "hr_v": 2.0406311751249357,
+      "stance_si": 4.686236475798426,
+      "imu_step_si": 8.906624654619463,
+      "speed": 1.2809135913848877
+    },
+    {
+      "subject_id": "HS_22",
+      "pkey": "HS",
+      "sensor": "Technoconcept",
+      "age": 42.0,
+      "hr_v": 1.1155120963468128,
+      "stance_si": 3.5710023555441492,
+      "imu_step_si": 5.812514562341093,
+      "speed": 1.2315757274627686
+    },
+    {
+      "subject_id": "HS_23",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 19.0,
+      "hr_v": 1.6311663837239412,
+      "stance_si": 5.341615846061763,
+      "imu_step_si": 7.9365344459539955,
+      "speed": 1.5296505689620972
+    },
+    {
+      "subject_id": "HS_24",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 47.0,
+      "hr_v": 3.243845131535661,
+      "stance_si": 3.9663426051109156,
+      "imu_step_si": 6.1745475433722845,
+      "speed": 1.439636468887329
+    },
+    {
+      "subject_id": "HS_25",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 27.0,
+      "hr_v": 4.375459140612305,
+      "stance_si": 2.6054760843048648,
+      "imu_step_si": 5.003784049069853,
+      "speed": 1.1253414154052734
+    },
+    {
+      "subject_id": "HS_26",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 71.0,
+      "hr_v": 2.628379071708674,
+      "stance_si": 5.132133282255059,
+      "imu_step_si": 8.219178082176755,
+      "speed": 1.3747645616531372
+    },
+    {
+      "subject_id": "HS_27",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 39.0,
+      "hr_v": 2.048242196857845,
+      "stance_si": 4.6383070089635305,
+      "imu_step_si": 2.081656955169218,
+      "speed": 1.4690239429473877
+    },
+    {
+      "subject_id": "HS_28",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 19.0,
+      "hr_v": 4.492586514679905,
+      "stance_si": 1.8964289230291,
+      "imu_step_si": 6.570254974249837,
+      "speed": 1.3329581022262573
+    },
+    {
+      "subject_id": "HS_29",
+      "pkey": "HS",
+      "sensor": "Technoconcept",
+      "age": 46.0,
+      "hr_v": 4.998377576166719,
+      "stance_si": 2.122205428189705,
+      "imu_step_si": 3.0315705001451487,
+      "speed": 1.183419942855835
+    },
+    {
+      "subject_id": "HS_3",
+      "pkey": "HS",
+      "sensor": "Technoconcept",
+      "age": 41.0,
+      "hr_v": 4.418213599192634,
+      "stance_si": 4.004834147010696,
+      "imu_step_si": 14.109799260939752,
+      "speed": 1.049258828163147
+    },
+    {
+      "subject_id": "HS_30",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 32.0,
+      "hr_v": 4.175852432053483,
+      "stance_si": 1.3790240702626873,
+      "imu_step_si": 1.9017640500981932,
+      "speed": 1.2339003086090088
+    },
+    {
+      "subject_id": "HS_31",
+      "pkey": "HS",
+      "sensor": "Technoconcept",
+      "age": 63.0,
+      "hr_v": 5.440176561504952,
+      "stance_si": 8.381527574023233,
+      "imu_step_si": 7.693194002484196,
+      "speed": 1.007234811782837
+    },
+    {
+      "subject_id": "HS_32",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 64.0,
+      "hr_v": 3.5651865632457045,
+      "stance_si": 1.1111786860429398,
+      "imu_step_si": 9.20301931139215,
+      "speed": 1.3973827362060547
+    },
+    {
+      "subject_id": "HS_33",
+      "pkey": "HS",
+      "sensor": "Technoconcept",
+      "age": 68.0,
+      "hr_v": 2.0389300645134143,
+      "stance_si": 3.3225067608089205,
+      "imu_step_si": 10.862430401776537,
+      "speed": 1.1615580320358276
+    },
+    {
+      "subject_id": "HS_34",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 18.0,
+      "hr_v": 3.647659444104259,
+      "stance_si": 1.6652240954543955,
+      "imu_step_si": 16.70537769249683,
+      "speed": 1.23516845703125
+    },
+    {
+      "subject_id": "HS_35",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 18.0,
+      "hr_v": 2.275083687335841,
+      "stance_si": 2.6909146503068055,
+      "imu_step_si": 4.329627173589374,
+      "speed": 1.2757434844970703
+    },
+    {
+      "subject_id": "HS_36",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 31.0,
+      "hr_v": 3.429704837127995,
+      "stance_si": 3.61684416346584,
+      "imu_step_si": 8.194976429622448,
+      "speed": 0.9811190366744995
+    },
+    {
+      "subject_id": "HS_37",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 27.0,
+      "hr_v": 4.1038363771877355,
+      "stance_si": 2.6140852062825566,
+      "imu_step_si": 5.50720938613581,
+      "speed": 1.6783654689788818
+    },
+    {
+      "subject_id": "HS_38",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 18.0,
+      "hr_v": 0.9040131572907558,
+      "stance_si": 2.9882974019003274,
+      "imu_step_si": 10.144224770245646,
+      "speed": 1.4033398628234863
+    },
+    {
+      "subject_id": "HS_39",
+      "pkey": "HS",
+      "sensor": "Technoconcept",
+      "age": 73.0,
+      "hr_v": 3.4122775494680004,
+      "stance_si": 8.482317205479402,
+      "imu_step_si": 13.226636931310065,
+      "speed": 0.8076218366622925
+    },
+    {
+      "subject_id": "HS_4",
+      "pkey": "HS",
+      "sensor": "Technoconcept",
+      "age": 83.0,
+      "hr_v": 4.170080363682539,
+      "stance_si": 3.486562542645815,
+      "imu_step_si": 6.393644328485237,
+      "speed": 0.8085352182388306
+    },
+    {
+      "subject_id": "HS_40",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 24.0,
+      "hr_v": 4.7174070026329815,
+      "stance_si": 1.470959912275306,
+      "imu_step_si": 1.9863148321004995,
+      "speed": 1.3197712898254395
+    },
+    {
+      "subject_id": "HS_41",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 51.0,
+      "hr_v": 3.085236804557512,
+      "stance_si": 2.6954676838912652,
+      "imu_step_si": 12.33564486009561,
+      "speed": 1.3848108053207397
+    },
+    {
+      "subject_id": "HS_42",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 38.0,
+      "hr_v": 3.1433482498485388,
+      "stance_si": 3.5107913963246333,
+      "imu_step_si": 4.229463175638521,
+      "speed": 1.1375370025634766
+    },
+    {
+      "subject_id": "HS_43",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 18.0,
+      "hr_v": 2.9210692623138197,
+      "stance_si": 1.1048112977595204,
+      "imu_step_si": 11.021314541116407,
+      "speed": 1.6104958057403564
+    },
+    {
+      "subject_id": "HS_44",
+      "pkey": "HS",
+      "sensor": "Technoconcept",
+      "age": 61.0,
+      "hr_v": 4.1073736263448115,
+      "stance_si": 2.052860473398538,
+      "imu_step_si": 6.382549404372997,
+      "speed": 1.103062391281128
+    },
+    {
+      "subject_id": "HS_45",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 81.0,
+      "hr_v": 3.6512600164168814,
+      "stance_si": 2.5383029543313747,
+      "imu_step_si": 5.244095956194149,
+      "speed": 1.0810019969940186
+    },
+    {
+      "subject_id": "HS_46",
+      "pkey": "HS",
+      "sensor": "Technoconcept",
+      "age": 56.0,
+      "hr_v": 2.309141457208044,
+      "stance_si": 1.3129401598928365,
+      "imu_step_si": 5.309028633084368,
+      "speed": 1.5540761947631836
+    },
+    {
+      "subject_id": "HS_47",
+      "pkey": "HS",
+      "sensor": "Technoconcept",
+      "age": 68.0,
+      "hr_v": 3.5648259074137423,
+      "stance_si": 2.5541836952902877,
+      "imu_step_si": 1.8007550010720663,
+      "speed": 1.1736094951629639
+    },
+    {
+      "subject_id": "HS_48",
+      "pkey": "HS",
+      "sensor": "Technoconcept",
+      "age": 36.0,
+      "hr_v": 4.163095302617706,
+      "stance_si": 2.5737569732574683,
+      "imu_step_si": 4.359967081874973,
+      "speed": 1.1575580835342407
+    },
+    {
+      "subject_id": "HS_49",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 83.0,
+      "hr_v": 2.605702209847893,
+      "stance_si": 9.541715054462292,
+      "imu_step_si": 11.959870968466175,
+      "speed": 1.037646770477295
+    },
+    {
+      "subject_id": "HS_5",
+      "pkey": "HS",
+      "sensor": "Technoconcept",
+      "age": 44.0,
+      "hr_v": 8.716866238765132,
+      "stance_si": 4.582695550827829,
+      "imu_step_si": 3.1418858404744814,
+      "speed": 1.4227491617202759
+    },
+    {
+      "subject_id": "HS_50",
+      "pkey": "HS",
+      "sensor": "Technoconcept",
+      "age": 85.0,
+      "hr_v": 5.244127762088327,
+      "stance_si": 3.034191671830466,
+      "imu_step_si": 6.066024301747528,
+      "speed": 0.9455778002738953
+    },
+    {
+      "subject_id": "HS_51",
+      "pkey": "HS",
+      "sensor": "Technoconcept",
+      "age": 41.0,
+      "hr_v": 1.440875658992873,
+      "stance_si": 4.642774933184883,
+      "imu_step_si": 5.985387720634602,
+      "speed": 1.1756072044372559
+    },
+    {
+      "subject_id": "HS_52",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 29.0,
+      "hr_v": 2.995191610278077,
+      "stance_si": 4.67524774207343,
+      "imu_step_si": 12.063756392316563,
+      "speed": 1.0980626344680786
+    },
+    {
+      "subject_id": "HS_53",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 25.0,
+      "hr_v": 3.174926521764925,
+      "stance_si": 4.524962801475083,
+      "imu_step_si": 5.143044690846516,
+      "speed": 0.9726942777633667
+    },
+    {
+      "subject_id": "HS_54",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 23.0,
+      "hr_v": 1.2761144856128002,
+      "stance_si": 5.135468390806797,
+      "imu_step_si": 2.646735546268674,
+      "speed": 1.266955018043518
+    },
+    {
+      "subject_id": "HS_55",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 53.0,
+      "hr_v": 3.0361186198961194,
+      "stance_si": 2.0480048216449775,
+      "imu_step_si": 4.918136538978634,
+      "speed": 1.5348585844039917
+    },
+    {
+      "subject_id": "HS_56",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 35.0,
+      "hr_v": 2.974869189540483,
+      "stance_si": 5.037742262265128,
+      "imu_step_si": 3.3095595656703054,
+      "speed": 1.1175352334976196
+    },
+    {
+      "subject_id": "HS_57",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 34.0,
+      "hr_v": 4.195196392680591,
+      "stance_si": 5.705617539171555,
+      "imu_step_si": 34.968934543750514,
+      "speed": 1.6238648891448975
+    },
+    {
+      "subject_id": "HS_58",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 26.0,
+      "hr_v": 1.6931162575325187,
+      "stance_si": 11.389951490636442,
+      "imu_step_si": 19.41690962095749,
+      "speed": 2.5
+    },
+    {
+      "subject_id": "HS_59",
+      "pkey": "HS",
+      "sensor": "Technoconcept",
+      "age": 43.0,
+      "hr_v": 3.2575001619163317,
+      "stance_si": 2.1779333868391015,
+      "imu_step_si": 9.174436008429574,
+      "speed": 1.080965280532837
+    },
+    {
+      "subject_id": "HS_6",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 22.586206436157227,
+      "hr_v": 3.346152373671111,
+      "stance_si": 3.5549883105300464,
+      "imu_step_si": 7.214207050915124,
+      "speed": 1.2961320877075195
+    },
+    {
+      "subject_id": "HS_60",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 40.0,
+      "hr_v": 4.194922875653257,
+      "stance_si": 4.7422751577395825,
+      "imu_step_si": 2.50235128641117,
+      "speed": 1.0596272945404053
+    },
+    {
+      "subject_id": "HS_61",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 19.0,
+      "hr_v": 3.172408954175434,
+      "stance_si": 0.9013048366514571,
+      "imu_step_si": 5.764871675720416,
+      "speed": 1.1440801620483398
+    },
+    {
+      "subject_id": "HS_62",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 27.0,
+      "hr_v": 3.6439873846841806,
+      "stance_si": 4.921906048727697,
+      "imu_step_si": 7.335939076998967,
+      "speed": 1.141217827796936
+    },
+    {
+      "subject_id": "HS_63",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 18.0,
+      "hr_v": 3.382825496139918,
+      "stance_si": 2.0654520170295347,
+      "imu_step_si": 4.01247465108314,
+      "speed": 1.1905548572540283
+    },
+    {
+      "subject_id": "HS_64",
+      "pkey": "HS",
+      "sensor": "Technoconcept",
+      "age": 63.0,
+      "hr_v": 3.085491860022894,
+      "stance_si": 2.5573209815269067,
+      "imu_step_si": 11.075624079763116,
+      "speed": 1.2536054849624634
+    },
+    {
+      "subject_id": "HS_65",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 56.0,
+      "hr_v": 2.494754423605329,
+      "stance_si": 6.639251445244745,
+      "imu_step_si": 8.771733668012404,
+      "speed": 1.2752671241760254
+    },
+    {
+      "subject_id": "HS_66",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 40.0,
+      "hr_v": 3.6260363263723834,
+      "stance_si": 2.5303836503778223,
+      "imu_step_si": 5.2337435963018395,
+      "speed": 1.2264306545257568
+    },
+    {
+      "subject_id": "HS_67",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 32.0,
+      "hr_v": 4.768660415592012,
+      "stance_si": 4.435074984494246,
+      "imu_step_si": 3.612050792735885,
+      "speed": 1.3099093437194824
+    },
+    {
+      "subject_id": "HS_68",
+      "pkey": "HS",
+      "sensor": "Technoconcept",
+      "age": 50.0,
+      "hr_v": 1.1190789441618554,
+      "stance_si": 6.826890344710517,
+      "imu_step_si": 8.505795726809584,
+      "speed": 1.2693524360656738
+    },
+    {
+      "subject_id": "HS_69",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 33.0,
+      "hr_v": 3.41012337860964,
+      "stance_si": 3.0587368924068192,
+      "imu_step_si": 1.807964832079681,
+      "speed": 1.2526495456695557
+    },
+    {
+      "subject_id": "HS_7",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 24.0,
+      "hr_v": 2.98142870870228,
+      "stance_si": 4.586206901209252,
+      "imu_step_si": 9.846484495115577,
+      "speed": 1.1134055852890015
+    },
+    {
+      "subject_id": "HS_70",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 43.0,
+      "hr_v": 3.4737561544959554,
+      "stance_si": 4.215181319885584,
+      "imu_step_si": 3.800037983748292,
+      "speed": 1.179818868637085
+    },
+    {
+      "subject_id": "HS_71",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 25.0,
+      "hr_v": 1.3105102491721565,
+      "stance_si": 1.9665462345513867,
+      "imu_step_si": 6.361523332726554,
+      "speed": 1.3236616849899292
+    },
+    {
+      "subject_id": "HS_72",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 18.0,
+      "hr_v": 1.2423513936401136,
+      "stance_si": 2.1139308811984763,
+      "imu_step_si": 6.884862859945028,
+      "speed": 1.4323813915252686
+    },
+    {
+      "subject_id": "HS_73",
+      "pkey": "HS",
+      "sensor": "Technoconcept",
+      "age": 38.0,
+      "hr_v": 4.910462721547498,
+      "stance_si": 4.928717285102005,
+      "imu_step_si": 1.3800419823768977,
+      "speed": 1.3081738948822021
+    },
+    {
+      "subject_id": "HS_8",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 18.0,
+      "hr_v": 1.0757231876075983,
+      "stance_si": 3.3039861708752873,
+      "imu_step_si": 14.398568232635835,
+      "speed": 1.5372084379196167
+    },
+    {
+      "subject_id": "HS_9",
+      "pkey": "HS",
+      "sensor": "XSens",
+      "age": 23.0,
+      "hr_v": 3.1250470123425615,
+      "stance_si": 2.2768019056166744,
+      "imu_step_si": 6.15028443807384,
+      "speed": 1.6168243885040283
+    },
+    {
+      "subject_id": "KOA_1",
+      "pkey": "KOA",
+      "sensor": "XSens",
+      "age": 60.0,
+      "hr_v": 2.0800070488299225,
+      "stance_si": 11.906183191513573,
+      "imu_step_si": 8.89999551264998,
+      "speed": 0.6157046556472778
+    },
+    {
+      "subject_id": "KOA_10",
+      "pkey": "KOA",
+      "sensor": "XSens",
+      "age": 81.0,
+      "hr_v": 2.70088941581148,
+      "stance_si": 2.6433272502059872,
+      "imu_step_si": 3.9791689400421366,
+      "speed": 1.1588259935379028
+    },
+    {
+      "subject_id": "KOA_11",
+      "pkey": "KOA",
+      "sensor": "XSens",
+      "age": 58.0,
+      "hr_v": 3.8636507484853455,
+      "stance_si": 1.9094822351102776,
+      "imu_step_si": 4.628481579486843,
+      "speed": 1.0436094999313354
+    },
+    {
+      "subject_id": "KOA_12",
+      "pkey": "KOA",
+      "sensor": "XSens",
+      "age": 89.0,
+      "hr_v": 2.563721257590239,
+      "stance_si": 3.991184686864995,
+      "imu_step_si": 7.334359854171072,
+      "speed": 0.7660359740257263
+    },
+    {
+      "subject_id": "KOA_13",
+      "pkey": "KOA",
+      "sensor": "XSens",
+      "age": 66.0,
+      "hr_v": 2.2831861986721136,
+      "stance_si": 5.510174175054899,
+      "imu_step_si": 5.1315449522701515,
+      "speed": 0.7703836560249329
+    },
+    {
+      "subject_id": "KOA_14",
+      "pkey": "KOA",
+      "sensor": "XSens",
+      "age": 66.0,
+      "hr_v": 2.020030703745516,
+      "stance_si": 14.388695097363629,
+      "imu_step_si": 6.640774812407532,
+      "speed": 0.9055014848709106
+    },
+    {
+      "subject_id": "KOA_15",
+      "pkey": "KOA",
+      "sensor": "XSens",
+      "age": 75.0,
+      "hr_v": 3.8318685570651696,
+      "stance_si": 6.1197606860789096,
+      "imu_step_si": 2.7995201630442335,
+      "speed": 0.6579756736755371
+    },
+    {
+      "subject_id": "KOA_16",
+      "pkey": "KOA",
+      "sensor": "XSens",
+      "age": 82.0,
+      "hr_v": 3.757608129583494,
+      "stance_si": 7.445946912445297,
+      "imu_step_si": 5.268921021666189,
+      "speed": 1.1527212858200073
+    },
+    {
+      "subject_id": "KOA_17",
+      "pkey": "KOA",
+      "sensor": "XSens",
+      "age": 56.0,
+      "hr_v": 2.258370672424136,
+      "stance_si": 7.01177711267812,
+      "imu_step_si": 3.3825675097751713,
+      "speed": 0.7717477083206177
+    },
+    {
+      "subject_id": "KOA_18",
+      "pkey": "KOA",
+      "sensor": "XSens",
+      "age": 84.0,
+      "hr_v": 0.8946280602178538,
+      "stance_si": 11.690990261809796,
+      "imu_step_si": 3.7904855535465556,
+      "speed": 0.31091830134391785
+    },
+    {
+      "subject_id": "KOA_2",
+      "pkey": "KOA",
+      "sensor": "XSens",
+      "age": 43.0,
+      "hr_v": 2.0205847233821155,
+      "stance_si": 4.2741643001048875,
+      "imu_step_si": 7.9077216398047705,
+      "speed": 1.197458267211914
+    },
+    {
+      "subject_id": "KOA_3",
+      "pkey": "KOA",
+      "sensor": "XSens",
+      "age": 71.0,
+      "hr_v": 2.817410387621264,
+      "stance_si": 3.93694396392346,
+      "imu_step_si": 5.913335951425028,
+      "speed": 1.2918891906738281
+    },
+    {
+      "subject_id": "KOA_4",
+      "pkey": "KOA",
+      "sensor": "XSens",
+      "age": 90.0,
+      "hr_v": 1.775911039283661,
+      "stance_si": 7.937741010413234,
+      "imu_step_si": 6.763274208433833,
+      "speed": 0.5387352108955383
+    },
+    {
+      "subject_id": "KOA_5",
+      "pkey": "KOA",
+      "sensor": "XSens",
+      "age": 53.0,
+      "hr_v": 2.5324193884399664,
+      "stance_si": 4.183594435077982,
+      "imu_step_si": 4.422594818918668,
+      "speed": 1.2859668731689453
+    },
+    {
+      "subject_id": "KOA_6",
+      "pkey": "KOA",
+      "sensor": "XSens",
+      "age": 70.0,
+      "hr_v": 1.3167332809089447,
+      "stance_si": 23.631906577164376,
+      "imu_step_si": 9.493709939320304,
+      "speed": 0.5073124170303345
+    },
+    {
+      "subject_id": "KOA_7",
+      "pkey": "KOA",
+      "sensor": "XSens",
+      "age": 74.0,
+      "hr_v": 2.6301021634952124,
+      "stance_si": 3.5604777364448106,
+      "imu_step_si": 1.0213971680373914,
+      "speed": 0.5555672645568848
+    },
+    {
+      "subject_id": "KOA_8",
+      "pkey": "KOA",
+      "sensor": "XSens",
+      "age": 83.0,
+      "hr_v": 2.733033611385778,
+      "stance_si": 11.914727065730382,
+      "imu_step_si": 10.198222368038058,
+      "speed": 0.7355865240097046
+    },
+    {
+      "subject_id": "KOA_9",
+      "pkey": "KOA",
+      "sensor": "XSens",
+      "age": 54.0,
+      "hr_v": 2.5027759426911578,
+      "stance_si": 4.622786686448221,
+      "imu_step_si": 6.82563774851794,
+      "speed": 0.6932387948036194
+    },
+    {
+      "subject_id": "PD_1",
+      "pkey": "PD",
+      "sensor": "Technoconcept",
+      "age": 73.66666412353516,
+      "hr_v": 2.920303569222231,
+      "stance_si": 9.951330953296228,
+      "imu_step_si": 6.314306367614496,
+      "speed": 0.6332270503044128
+    },
+    {
+      "subject_id": "PD_10",
+      "pkey": "PD",
+      "sensor": "Technoconcept",
+      "age": 86.0,
+      "hr_v": 4.362054565801836,
+      "stance_si": 6.3210677449430825,
+      "imu_step_si": 5.184759433865841,
+      "speed": 0.929936408996582
+    },
+    {
+      "subject_id": "PD_11",
+      "pkey": "PD",
+      "sensor": "Technoconcept",
+      "age": 67.0,
+      "hr_v": 4.408785229254864,
+      "stance_si": 7.612243806121638,
+      "imu_step_si": 6.801233780747867,
+      "speed": 1.3535575866699219
+    },
+    {
+      "subject_id": "PD_12",
+      "pkey": "PD",
+      "sensor": "Technoconcept",
+      "age": 65.0,
+      "hr_v": 3.739370442067995,
+      "stance_si": 4.459593304987252,
+      "imu_step_si": 5.376740772944103,
+      "speed": 0.8209306597709656
+    },
+    {
+      "subject_id": "PD_13",
+      "pkey": "PD",
+      "sensor": "Technoconcept",
+      "age": 71.0,
+      "hr_v": 3.0857242162814766,
+      "stance_si": 11.351718492249342,
+      "imu_step_si": 7.607399823446461,
+      "speed": 1.368320107460022
+    },
+    {
+      "subject_id": "PD_14",
+      "pkey": "PD",
+      "sensor": "Technoconcept",
+      "age": 56.0,
+      "hr_v": 4.865970364700037,
+      "stance_si": 1.5617919154143358,
+      "imu_step_si": 1.817907567744454,
+      "speed": 1.0012965202331543
+    },
+    {
+      "subject_id": "PD_15",
+      "pkey": "PD",
+      "sensor": "Technoconcept",
+      "age": 55.33333206176758,
+      "hr_v": 3.572950977217393,
+      "stance_si": 6.364287981607662,
+      "imu_step_si": 5.2189235154839055,
+      "speed": 1.3758100271224976
+    },
+    {
+      "subject_id": "PD_16",
+      "pkey": "PD",
+      "sensor": "Technoconcept",
+      "age": 57.0,
+      "hr_v": 2.9412024658727467,
+      "stance_si": 2.3252858962151994,
+      "imu_step_si": 11.094741403220175,
+      "speed": 1.2329223155975342
+    },
+    {
+      "subject_id": "PD_17",
+      "pkey": "PD",
+      "sensor": "Technoconcept",
+      "age": 69.0,
+      "hr_v": 5.085821292579605,
+      "stance_si": 3.6241366736440277,
+      "imu_step_si": 3.5099823923298947,
+      "speed": 0.9049997329711914
+    },
+    {
+      "subject_id": "PD_18",
+      "pkey": "PD",
+      "sensor": "Technoconcept",
+      "age": 87.0,
+      "hr_v": 3.980777837320839,
+      "stance_si": 4.407601707845672,
+      "imu_step_si": 6.0355406978709425,
+      "speed": 1.0912535190582275
+    },
+    {
+      "subject_id": "PD_19",
+      "pkey": "PD",
+      "sensor": "Technoconcept",
+      "age": 68.0,
+      "hr_v": 2.705774665379143,
+      "stance_si": 1.4362194345329753,
+      "imu_step_si": 3.4629767208032574,
+      "speed": 0.9055074453353882
+    },
+    {
+      "subject_id": "PD_2",
+      "pkey": "PD",
+      "sensor": "Technoconcept",
+      "age": 88.0,
+      "hr_v": 3.1119160293859367,
+      "stance_si": 5.722175388283722,
+      "imu_step_si": 16.31826608815547,
+      "speed": 0.6565649509429932
+    },
+    {
+      "subject_id": "PD_20",
+      "pkey": "PD",
+      "sensor": "Technoconcept",
+      "age": 79.5,
+      "hr_v": 3.147692815532886,
+      "stance_si": 3.3710546473245158,
+      "imu_step_si": 9.01298842097927,
+      "speed": 1.0097198486328125
+    },
+    {
+      "subject_id": "PD_21",
+      "pkey": "PD",
+      "sensor": "Technoconcept",
+      "age": 85.0,
+      "hr_v": 3.9583777367827535,
+      "stance_si": 7.842478190812706,
+      "imu_step_si": 4.195800810354728,
+      "speed": 0.7778995633125305
+    },
+    {
+      "subject_id": "PD_22",
+      "pkey": "PD",
+      "sensor": "Technoconcept",
+      "age": 58.0,
+      "hr_v": 3.7827669638454844,
+      "stance_si": 3.993135451568409,
+      "imu_step_si": 8.260369530576352,
+      "speed": 1.1544482707977295
+    },
+    {
+      "subject_id": "PD_23",
+      "pkey": "PD",
+      "sensor": "XSens",
+      "age": 80.0,
+      "hr_v": 2.9418912818064507,
+      "stance_si": 9.025516497555952,
+      "imu_step_si": 5.244302459561708,
+      "speed": 1.0637166500091553
+    },
+    {
+      "subject_id": "PD_24",
+      "pkey": "PD",
+      "sensor": "Technoconcept",
+      "age": 78.0,
+      "hr_v": 3.19000451476008,
+      "stance_si": 3.1126545963951564,
+      "imu_step_si": 5.6815077047888884,
+      "speed": 0.7059632539749146
+    },
+    {
+      "subject_id": "PD_3",
+      "pkey": "PD",
+      "sensor": "Technoconcept",
+      "age": 81.0,
+      "hr_v": 2.910839707881812,
+      "stance_si": 3.040545024957504,
+      "imu_step_si": 8.875143187257866,
+      "speed": 0.9164120554924011
+    },
+    {
+      "subject_id": "PD_4",
+      "pkey": "PD",
+      "sensor": "Technoconcept",
+      "age": 90.0,
+      "hr_v": 4.940199901844421,
+      "stance_si": 5.937159789013049,
+      "imu_step_si": 6.176277164683452,
+      "speed": 0.8089340925216675
+    },
+    {
+      "subject_id": "PD_5",
+      "pkey": "PD",
+      "sensor": "Technoconcept",
+      "age": 79.0,
+      "hr_v": 2.7419167422751842,
+      "stance_si": 14.765359479138151,
+      "imu_step_si": 7.825355672567143,
+      "speed": 0.6566224694252014
+    },
+    {
+      "subject_id": "PD_6",
+      "pkey": "PD",
+      "sensor": "XSens",
+      "age": 87.0,
+      "hr_v": 3.2666956377359972,
+      "stance_si": 4.159309205909385,
+      "imu_step_si": 4.15061817034192,
+      "speed": 0.5896956324577332
+    },
+    {
+      "subject_id": "PD_7",
+      "pkey": "PD",
+      "sensor": "Technoconcept",
+      "age": 89.0,
+      "hr_v": 3.5262924194644336,
+      "stance_si": 5.236883633942859,
+      "imu_step_si": 4.814005784212901,
+      "speed": 0.700737714767456
+    },
+    {
+      "subject_id": "PD_8",
+      "pkey": "PD",
+      "sensor": "Technoconcept",
+      "age": 70.0,
+      "hr_v": 3.93100635639792,
+      "stance_si": 3.5352306210205313,
+      "imu_step_si": 6.183964466911798,
+      "speed": 1.2366816997528076
+    },
+    {
+      "subject_id": "PD_9",
+      "pkey": "PD",
+      "sensor": "Technoconcept",
+      "age": 64.0,
+      "hr_v": 3.542204457112393,
+      "stance_si": 3.3874956838138623,
+      "imu_step_si": 6.433775974796748,
+      "speed": 0.6364147663116455
+    },
+    {
+      "subject_id": "RIL_1",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 62.0,
+      "hr_v": 2.4713564126255854,
+      "stance_si": 5.1815602964914955,
+      "imu_step_si": 9.14756884133824,
+      "speed": 0.8631271123886108
+    },
+    {
+      "subject_id": "RIL_10",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 64.0,
+      "hr_v": 5.404372658579238,
+      "stance_si": 8.329247080964851,
+      "imu_step_si": 2.887163655962381,
+      "speed": 0.8673744201660156
+    },
+    {
+      "subject_id": "RIL_11",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 59.0,
+      "hr_v": 3.246230824912266,
+      "stance_si": 2.418901119868136,
+      "imu_step_si": 3.9095041486776205,
+      "speed": 1.0266544818878174
+    },
+    {
+      "subject_id": "RIL_12",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 64.0,
+      "hr_v": 3.2243005549582824,
+      "stance_si": 7.55854905427652,
+      "imu_step_si": 2.8191214195180576,
+      "speed": 0.7112219929695129
+    },
+    {
+      "subject_id": "RIL_13",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 54.0,
+      "hr_v": 1.5665703461937497,
+      "stance_si": 2.7715781224751455,
+      "imu_step_si": 5.28459042982962,
+      "speed": 1.228456735610962
+    },
+    {
+      "subject_id": "RIL_14",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 66.0,
+      "hr_v": 3.213216327060927,
+      "stance_si": 2.8387580533244074,
+      "imu_step_si": 7.308243048245586,
+      "speed": 0.8672165870666504
+    },
+    {
+      "subject_id": "RIL_15",
+      "pkey": "RIL",
+      "sensor": "XSens",
+      "age": 64.0,
+      "hr_v": 3.516994237206211,
+      "stance_si": 1.3786709987312662,
+      "imu_step_si": 3.7808930325786063,
+      "speed": 1.0695312023162842
+    },
+    {
+      "subject_id": "RIL_16",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 62.0,
+      "hr_v": 3.0324775170474205,
+      "stance_si": 7.019466024440062,
+      "imu_step_si": 13.716977802473398,
+      "speed": 0.8085204362869263
+    },
+    {
+      "subject_id": "RIL_17",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 64.0,
+      "hr_v": 3.866960738409454,
+      "stance_si": 1.6570344564318682,
+      "imu_step_si": 6.63743989946488,
+      "speed": 1.020686388015747
+    },
+    {
+      "subject_id": "RIL_18",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 84.0,
+      "hr_v": 3.141365723795002,
+      "stance_si": 3.689167864749978,
+      "imu_step_si": 2.4445364212271103,
+      "speed": 0.8414309620857239
+    },
+    {
+      "subject_id": "RIL_19",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 66.0,
+      "hr_v": 3.514784510886966,
+      "stance_si": 3.3890587661594793,
+      "imu_step_si": 4.857465052089528,
+      "speed": 0.6823680400848389
+    },
+    {
+      "subject_id": "RIL_2",
+      "pkey": "RIL",
+      "sensor": "XSens",
+      "age": 26.0,
+      "hr_v": 1.4031162332200013,
+      "stance_si": 4.613802364343551,
+      "imu_step_si": 8.735634046408085,
+      "speed": 1.1028425693511963
+    },
+    {
+      "subject_id": "RIL_20",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 67.0,
+      "hr_v": 3.1481500164625085,
+      "stance_si": 5.455366286812452,
+      "imu_step_si": 9.599314817567079,
+      "speed": 1.0227320194244385
+    },
+    {
+      "subject_id": "RIL_21",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 71.0,
+      "hr_v": 3.2028443227596313,
+      "stance_si": 2.824043369381434,
+      "imu_step_si": 5.171425987421921,
+      "speed": 0.7546528577804565
+    },
+    {
+      "subject_id": "RIL_22",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 52.0,
+      "hr_v": 1.2356261752690116,
+      "stance_si": 34.51837760135384,
+      "imu_step_si": 4.8436251441672376,
+      "speed": 0.24801640212535858
+    },
+    {
+      "subject_id": "RIL_23",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 59.0,
+      "hr_v": 1.9206963067496645,
+      "stance_si": 18.44018999079286,
+      "imu_step_si": 13.262423461885803,
+      "speed": 0.8436562418937683
+    },
+    {
+      "subject_id": "RIL_24",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 80.5,
+      "hr_v": 3.2305406283404485,
+      "stance_si": 3.370240483942191,
+      "imu_step_si": 3.2963885620210824,
+      "speed": 0.5902932286262512
+    },
+    {
+      "subject_id": "RIL_25",
+      "pkey": "RIL",
+      "sensor": "XSens",
+      "age": 44.0,
+      "hr_v": 2.7633992075452882,
+      "stance_si": 2.790477504621883,
+      "imu_step_si": 7.504951757699897,
+      "speed": 0.6204565167427063
+    },
+    {
+      "subject_id": "RIL_26",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 76.33333587646484,
+      "hr_v": 2.08448129002572,
+      "stance_si": 8.280358270719516,
+      "imu_step_si": 6.975331116314352,
+      "speed": 0.41806745529174805
+    },
+    {
+      "subject_id": "RIL_27",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 74.0,
+      "hr_v": 3.688431053493364,
+      "stance_si": 7.069064662899583,
+      "imu_step_si": 6.814989455967835,
+      "speed": 0.7966580986976624
+    },
+    {
+      "subject_id": "RIL_28",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 46.52631759643555,
+      "hr_v": 1.5139334919906802,
+      "stance_si": 8.641098088869,
+      "imu_step_si": 6.844367700645272,
+      "speed": 0.5400732159614563
+    },
+    {
+      "subject_id": "RIL_29",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 57.66666793823242,
+      "hr_v": 1.9833625970495623,
+      "stance_si": 17.002716747647913,
+      "imu_step_si": 6.963350280824565,
+      "speed": 0.4947509467601776
+    },
+    {
+      "subject_id": "RIL_3",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 22.0,
+      "hr_v": 2.974713753312263,
+      "stance_si": 2.886783971008323,
+      "imu_step_si": 4.141106164973385,
+      "speed": 1.1642509698867798
+    },
+    {
+      "subject_id": "RIL_30",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 60.0,
+      "hr_v": 4.014113483263793,
+      "stance_si": 6.151787871007684,
+      "imu_step_si": 6.754921899283606,
+      "speed": 0.8519946932792664
+    },
+    {
+      "subject_id": "RIL_31",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 54.0,
+      "hr_v": 3.9086669349838936,
+      "stance_si": 22.739376216352444,
+      "imu_step_si": 8.7919397497783,
+      "speed": 0.7489248514175415
+    },
+    {
+      "subject_id": "RIL_32",
+      "pkey": "RIL",
+      "sensor": "XSens",
+      "age": 67.79166412353516,
+      "hr_v": 2.8962912712905102,
+      "stance_si": 3.0445880229487536,
+      "imu_step_si": 7.670469400477682,
+      "speed": 0.9846072196960449
+    },
+    {
+      "subject_id": "RIL_33",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 62.0,
+      "hr_v": 7.593079785198721,
+      "stance_si": 2.863653523937057,
+      "imu_step_si": 4.2020538829691905,
+      "speed": 0.8764830827713013
+    },
+    {
+      "subject_id": "RIL_34",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 68.0,
+      "hr_v": 6.550864022311956,
+      "stance_si": 1.9210988305294046,
+      "imu_step_si": 1.4619503968082554,
+      "speed": 0.8832230567932129
+    },
+    {
+      "subject_id": "RIL_35",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 35.0,
+      "hr_v": 1.2013492492587894,
+      "stance_si": 10.441203488174118,
+      "imu_step_si": 5.458129917632691,
+      "speed": 0.9487703442573547
+    },
+    {
+      "subject_id": "RIL_36",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 54.0,
+      "hr_v": 1.13796791608585,
+      "stance_si": 3.4982803962843456,
+      "imu_step_si": 7.7526759136875425,
+      "speed": 0.8849250078201294
+    },
+    {
+      "subject_id": "RIL_37",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 70.0,
+      "hr_v": 3.227325084088128,
+      "stance_si": 50.10273518333893,
+      "imu_step_si": 2.83318086188296,
+      "speed": 0.49627333879470825
+    },
+    {
+      "subject_id": "RIL_38",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 54.0,
+      "hr_v": 1.8836874256100273,
+      "stance_si": 2.5961423837007507,
+      "imu_step_si": 10.302040343884588,
+      "speed": 1.2228114604949951
+    },
+    {
+      "subject_id": "RIL_39",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 67.5,
+      "hr_v": 1.9896887664638663,
+      "stance_si": 4.065737809241943,
+      "imu_step_si": 4.436966799314009,
+      "speed": 0.4178321957588196
+    },
+    {
+      "subject_id": "RIL_4",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 61.0,
+      "hr_v": 1.0706325482184336,
+      "stance_si": 23.300253114800057,
+      "imu_step_si": 2.387166847097698,
+      "speed": 0.20000000298023224
+    },
+    {
+      "subject_id": "RIL_40",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 50.0,
+      "hr_v": 4.389538838322021,
+      "stance_si": 3.7230299010191916,
+      "imu_step_si": 4.270045571589992,
+      "speed": 1.1179625988006592
+    },
+    {
+      "subject_id": "RIL_41",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 37.0,
+      "hr_v": 2.5336953020988826,
+      "stance_si": 2.7476927884066096,
+      "imu_step_si": 2.943625692035938,
+      "speed": 1.1027740240097046
+    },
+    {
+      "subject_id": "RIL_42",
+      "pkey": "RIL",
+      "sensor": "XSens",
+      "age": 65.0,
+      "hr_v": 1.1760054975085552,
+      "stance_si": 21.460023968755245,
+      "imu_step_si": 3.269401366212377,
+      "speed": 0.20000000298023224
+    },
+    {
+      "subject_id": "RIL_43",
+      "pkey": "RIL",
+      "sensor": "XSens",
+      "age": 22.0,
+      "hr_v": 2.4542207371047646,
+      "stance_si": 1.8989082021284442,
+      "imu_step_si": 5.024870055452423,
+      "speed": 1.184219241142273
+    },
+    {
+      "subject_id": "RIL_44",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 62.0,
+      "hr_v": 2.6367243569321452,
+      "stance_si": 7.3573086956764415,
+      "imu_step_si": 9.69927393291619,
+      "speed": 0.7181814312934875
+    },
+    {
+      "subject_id": "RIL_45",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 51.0,
+      "hr_v": 2.40620525347034,
+      "stance_si": 4.044800438805259,
+      "imu_step_si": 4.809292514616713,
+      "speed": 1.4026473760604858
+    },
+    {
+      "subject_id": "RIL_46",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 64.0,
+      "hr_v": 2.1728377630264917,
+      "stance_si": 4.2060494271453335,
+      "imu_step_si": 5.572278742338292,
+      "speed": 0.7031451463699341
+    },
+    {
+      "subject_id": "RIL_47",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": NaN,
+      "hr_v": 2.0427127477293987,
+      "stance_si": 1.6600726506050578,
+      "imu_step_si": 5.450223713639152,
+      "speed": 1.0642262697219849
+    },
+    {
+      "subject_id": "RIL_48",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 66.5,
+      "hr_v": 3.6221933518737996,
+      "stance_si": 13.788749277642927,
+      "imu_step_si": 6.203680281221521,
+      "speed": 0.7003973722457886
+    },
+    {
+      "subject_id": "RIL_49",
+      "pkey": "RIL",
+      "sensor": "XSens",
+      "age": 62.0,
+      "hr_v": 2.3310961407031607,
+      "stance_si": 3.5907482556215777,
+      "imu_step_si": 5.746717867447321,
+      "speed": 0.8766376376152039
+    },
+    {
+      "subject_id": "RIL_5",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 81.0,
+      "hr_v": 3.1306625412553712,
+      "stance_si": 6.721110395254248,
+      "imu_step_si": 7.318895049516511,
+      "speed": 0.7573281526565552
+    },
+    {
+      "subject_id": "RIL_50",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 80.0,
+      "hr_v": 3.755934652521289,
+      "stance_si": 4.214226415214889,
+      "imu_step_si": 5.557242429971172,
+      "speed": 0.795829713344574
+    },
+    {
+      "subject_id": "RIL_51",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 73.0,
+      "hr_v": 2.392007006129834,
+      "stance_si": 5.660478346840385,
+      "imu_step_si": 10.519229068233475,
+      "speed": 0.6811427474021912
+    },
+    {
+      "subject_id": "RIL_6",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 57.0,
+      "hr_v": 2.494818880422334,
+      "stance_si": 1.8762009304602068,
+      "imu_step_si": 4.924723025566289,
+      "speed": 0.6529718637466431
+    },
+    {
+      "subject_id": "RIL_7",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 65.0,
+      "hr_v": 1.963238510339665,
+      "stance_si": 21.83678792043033,
+      "imu_step_si": 9.808645368088941,
+      "speed": 0.4903881549835205
+    },
+    {
+      "subject_id": "RIL_8",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 52.0,
+      "hr_v": 4.040442584244348,
+      "stance_si": 3.0111391063041433,
+      "imu_step_si": 3.4716215907364933,
+      "speed": 0.9607919454574585
+    },
+    {
+      "subject_id": "RIL_9",
+      "pkey": "RIL",
+      "sensor": "Technoconcept",
+      "age": 70.0,
+      "hr_v": 1.2716046666676277,
+      "stance_si": 1.961595147961526,
+      "imu_step_si": 11.596788581611133,
+      "speed": 0.5670102834701538
+    }
+  ],
+  "clean_figures": {
+    "status": "patched_only",
+    "patched_script": "/content/neuro_phd_work/results/paper1_gait/figures_v8_clean/_figures_v8_clean_patched.py",
+    "note": "Run patched script with NB06 context if entry name differs."
+  }
+}
