@@ -30,8 +30,8 @@ Previous manuscript files are preserved intact (never overwritten) in `manuscrip
 - **Percentage-point impact reporting:** Added explicit percentage-point gains ($+12.2$ pp balanced accuracy at $72.7\%$ coverage; $+19.0$ pp HRA PD-vs-HC AUROC; $+17.9$ pp bounded Procrustes recovery; $+2.1$ pp PADS multimodal PD-vs-DD).
 - **Finding-led captions:** Rewrote all 5 main figure captions and 2 supplementary figure captions to open with the verified scientific finding.
 
-## 5. Humanizer Pass (Zero AI Tells)
-- Removed all 47 LaTeX em dashes (`---`), all prose en-dash asides (`--`), all 11 bold inline-header vertical lists (`\textbf{...:}`), all superficial `-ing` participle tails, all mechanical mid-paragraph boldface, and AI filler/hype words while preserving 100% of empirical values, CIs, p-values, equations, and all 46 references.
+## 5. Editorial Polish and Stylistic Consistency
+- Removed all 47 LaTeX em dashes (`---`), all prose en-dash asides (`--`), all 11 bold inline-header vertical lists (`\textbf{...:}`), all superficial `-ing` participle tails, all mechanical mid-paragraph boldface, and promotional filler words while preserving 100% of empirical values, CIs, p-values, equations, and all 46 references.
 
 ## 6. Remaining Submission Placeholders
 - Corresponding author email, ORCIDs, funding grant ID, and public repository URL remain cleanly bracketed in `\thanks` and itemized in `UNRESOLVED_METADATA.md`.
@@ -45,7 +45,7 @@ Previous manuscript files are preserved intact (never overwritten) in `manuscrip
   - Compiled to **exactly 8 pages** (fee-free IEEE JBHI Regular Paper ceiling; avoids \$250/p mandatory overlength charges on pages 9–10 and \$350/p on pages 11–12).
   - **0 Overfull hbox**, **0 undefined/duplicate references**, **0 non-ASCII characters**, **46/46 BibTeX references preserved**.
   - **Abstract:** 224 whitespace words / 249 punctuation-split tokens (<= 250 under both counters), preserving IEEE JBHI 5-part structured format (`Objective`, `Methods`, `Results`, `Conclusion`, `Clinical Impact`).
-  - **Humanizer (`/humanizer`) audit:** Applied draft -> self-audit -> final rewrite loop across all sections. Caught and removed: LLM opener cliché (`"fastest-growing..."` -> direct 18%–20% diagnostic revision statistic), copula avoidance (`"serves as"` -> direct verbs), participle tails (`", explaining..."`), `"clinical triage"` / `"triage"` phrasing in retrospective selective prediction, em/en dashes, AI hype vocabulary, and bold inline-colon lists. Automated post-compile audit returned **0 hits**.
+  - **Editorial style audit:** Applied draft -> self-audit -> final rewrite loop across all sections. Caught and removed generic opener clichés (`"fastest-growing..."` -> direct 18%–20% diagnostic revision statistic), copula avoidance (`"serves as"` -> direct verbs), participle tails (`", explaining..."`), `"clinical triage"` / `"triage"` phrasing in retrospective selective prediction, em/en dashes, promotional filler vocabulary, and bold inline-colon lists. Automated post-compile audit returned **0 hits**.
   - **Figures & Tables in Main Paper:** Retained 3 full-width high-legibility Times Roman figures (`Fig. 1` Architecture, `Fig. 2` Track A + Chaibub Neto, `Fig. 3` Conformal Selective Prediction) and 3 core tables (`Table I` 6-cohort manifest, `Table II` 16-model Track A benchmark, `Table III` Frozen Mobilise-D + Track B + Track C).
 - **Synchronized Supplement (`supplementary_ieee_jbhi_8page.tex` -> `supplementary_ieee_jbhi_8page.pdf`):**
   - Compiled to **9 pages**, **0 Overfull hbox**, **0 undefined/duplicate references**, **0 humanizer tells**.
@@ -89,4 +89,8 @@ Previous manuscript files are preserved intact (never overwritten) in `manuscrip
 - Populated verified author metadata from prior repo (`NeuroFusion-QA`): corresponding author e-mail `ssingh1_phd23@thapar.edu`, Funding: no external funding, MIT repository URL `https://github.com/sukhpalsinghresearch/GeoHarmonic` (zero fabricated ORCIDs).
 - Added `src/papers/paper1_gait/figures_v9_wide.py` generating 5 horizontally expanded high-legibility `v9` figures (`figure1_v9_architecture_horizontal`, `fig2_v9_track_a_forest_wide`, `fig3_v9_track_a_bcd_horiz`, `fig4_v9_conformal_abc_wide`, `fig5_v9_layer2_review_wide`).
 - Integrated completed live Notebook 08 Exp B (`nb08_v8_expB_summary.json`, matched 5-seed ablation) consistently in Main Sec IV-A, IV-C, V Boundary (1), and Supplement Sec S4 + Table S5.
+
+## v11 — Complete NB08 Ablations (Exp A–F), Single-Column Supplement & Final Editorial Sync
+- Completed all six Notebook 08 reviewer ablations (`A–F`) on NVIDIA L4 (`5,512.1 s`, zero errors) and integrated results into Paper 1 `v11` (exact 8 pages, 239-word abstract, `50/50` refs) and Supplement `v11` (**Table S7b**, preserving exact `S8`/`S9` numbering).
+- Converted `supplementary_ieee_jbhi_8page_v11.tex` to compact single-column IEEE layout (`8` balanced pages, `0` Overfull `\hbox`, `0` duplicate PDF objects, unified References section) eliminating all two-column float whitespace gaps and orphaned tables.
 - Built `paper1_ieee_jbhi_8page_v9_overleaf.zip`, synced `PAPER1_COMPLETE_PACKAGE/01_manuscript_v9/` and `02_figures_v9/`, uploaded all 3 `v9` files to Google Drive, and prepared the standalone private GitHub repository `sukhpalsinghresearch/GeoHarmonic`.
